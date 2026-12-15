@@ -4,11 +4,108 @@
 <meta charset="utf-8" />
 <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover" />
 <meta name="theme-color" content="#f7f8f4" />
+<meta name="mobile-web-app-capable" content="yes" />
+<meta name="apple-mobile-web-app-capable" content="yes" />
+<meta name="apple-mobile-web-app-status-bar-style" content="default" />
+<meta name="apple-mobile-web-app-title" content="My OS" />
+<link rel="apple-touch-icon" href="data:image/png;base64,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" />
+<link rel="icon" href="data:image/png;base64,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" />
+<link rel="manifest" href='data:application/manifest+json,{"name":"My OS","short_name":"My OS","display":"standalone","start_url":".","background_color":"%23f7f8f4","theme_color":"%23176b69"}' />
 <meta name="description" content="My OS — 自分の記録・変化・未来を整理するパーソナルOS" />
 <title>My OS — Personal Memory OS</title>
 <style>
 :root{--ink:#20302e;--muted:#71817c;--line:#dce6df;--paper:#fffefa;--bg:#f7f8f4;--teal:#176b69;--teal-dark:#0e504d;--soft:#e5f1ed;--sand:#eee8dc;--danger:#aa4b4b;--shadow:0 16px 38px rgba(30,60,48,.07)}*{box-sizing:border-box}body{margin:0;background:radial-gradient(circle at 88% 2%,#e8f2ec,transparent 30rem),var(--bg);color:var(--ink);font-family:ui-sans-serif,system-ui,-apple-system,BlinkMacSystemFont,"Hiragino Kaku Gothic ProN","Yu Gothic",sans-serif}button,input,textarea{font:inherit}button{cursor:pointer}button:disabled{opacity:.55;cursor:not-allowed}.shell{min-height:100vh}.top{height:68px;display:flex;align-items:center;justify-content:space-between;padding:0 max(18px,calc((100vw - 1080px)/2));border-bottom:1px solid #dce5df;background:#f7f8f4e8;backdrop-filter:blur(14px);position:sticky;top:0;z-index:5}.brand{border:0;background:transparent;display:flex;align-items:center;gap:10px;padding:0;color:var(--ink);text-align:left}.brand i{display:block;width:3px;height:31px;background:var(--teal)}.brand b{display:flex;flex-direction:column;font-size:11px;line-height:.88;letter-spacing:.18em}.brand b:last-child{color:var(--teal)}.top-actions{display:flex;gap:8px}.main{width:min(calc(100% - 32px),980px);margin:auto;padding:54px 0 80px}.hero{display:flex;align-items:flex-end;justify-content:space-between;gap:20px}.eyebrow{color:var(--teal);font-size:10px;font-weight:800;letter-spacing:.2em;margin:0 0 10px}.hero h1{font-size:clamp(32px,6vw,52px);letter-spacing:-.07em;line-height:1.05;margin:0 0 13px}.hero p{color:var(--muted);font-size:14px;margin:0}.tabs{display:flex;gap:26px;border-bottom:1px solid var(--line);margin:48px 0 34px}.tabs button{color:#899691;background:none;border:0;border-bottom:2px solid transparent;padding:0 0 15px;font-size:15px;font-weight:800}.tabs button.on{color:var(--teal);border-color:var(--teal)}.btn{display:inline-flex;align-items:center;justify-content:center;gap:7px;border:0;border-radius:11px;padding:14px 18px;font-size:14px;font-weight:800;transition:.16s ease}.btn.primary{background:var(--teal);color:white;box-shadow:0 8px 18px #176b6926}.btn.primary:hover{background:var(--teal-dark);transform:translateY(-1px)}.btn.soft{background:var(--soft);color:var(--teal-dark)}.btn.ghost{background:transparent;color:var(--muted);border:1px solid var(--line)}.btn.danger{color:var(--danger)}.icon{display:inline-flex;align-items:center;justify-content:center;min-width:42px;min-height:42px;border-radius:10px;background:#ffffff80;border:1px solid var(--line);color:var(--muted)}.card{background:#fffefaeb;border:1px solid var(--line);border-radius:18px;box-shadow:var(--shadow)}.section{margin-bottom:38px}.section-head{display:flex;align-items:center;gap:12px;margin-bottom:18px}.section-head .mark{width:38px;height:38px;display:grid;place-items:center;background:var(--sand);border-radius:11px;color:var(--teal);font-size:18px}.section-head h2{font-size:23px;letter-spacing:-.05em;margin:0}.section-head .eyebrow{margin-bottom:4px}.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:12px}.info{padding:20px;border:1px solid var(--line);border-radius:14px;background:#fffefaad}.info h3{font-size:16px;color:var(--teal-dark);margin:0 0 8px}.info p{font-size:14px;line-height:1.8;color:#657570;white-space:pre-wrap;margin:0}.list-items{margin:0;padding-left:20px;color:#657570;font-size:14px;line-height:1.8}.todo-list{list-style:none;margin:0;padding:0;display:grid;gap:7px}.todo-item{display:flex;align-items:flex-start;gap:8px;padding:9px 0;border-bottom:1px solid var(--line)}.todo-item input{width:22px;height:22px;flex:0 0 auto;margin-top:2px;accent-color:var(--teal)}.todo-item-body{flex:1;min-width:0}.todo-item-text{line-height:1.7;color:#657570;white-space:pre-wrap}.todo-item.done .todo-item-text{text-decoration:line-through;color:#9aa7a2}.todo-due{display:block;font-size:11px;color:var(--teal);margin-top:3px}.todo-delete{border:0;background:none;color:var(--danger);font-size:18px;line-height:1;padding:2px 4px;min-width:30px}.wiki-article{padding:0;overflow:hidden}.wiki-title{padding:19px 22px;background:var(--teal);color:#fff;font-size:24px;font-weight:900;letter-spacing:.02em}.wiki-lead{padding:20px 22px;margin:0;border-bottom:1px solid var(--line);font-size:15px;line-height:1.9;color:#455a55;white-space:pre-wrap}.wiki-columns{display:grid;grid-template-columns:minmax(220px,290px) 1fr;gap:24px;padding:22px}.infobox{align-self:start;border:1px solid #cbd9d1;background:#fbfcf9;border-radius:6px;overflow:hidden}.infobox h3{margin:0;padding:11px;text-align:center;background:var(--sand);font-size:16px}.infobox table{width:100%;border-collapse:collapse}.infobox th,.infobox td{padding:10px;border-top:1px solid #dce6df;text-align:left;vertical-align:top;font-size:12px;line-height:1.6}.infobox th{width:36%;background:#eef2ee;color:#455a55}.wiki-sections{min-width:0}.wiki-section{border-bottom:1px solid var(--line)}.wiki-section summary{padding:12px 4px;font-size:20px;font-weight:900;cursor:pointer;list-style:none}.wiki-section summary:before{content:"⌄";display:inline-block;margin-right:10px;color:var(--teal);transition:.15s}.wiki-section:not([open]) summary:before{transform:rotate(-90deg)}.wiki-section p{margin:0 4px 18px;color:#526662;line-height:1.9;white-space:pre-wrap}.wiki-empty{color:var(--muted);font-size:13px}@media(max-width:680px){.wiki-columns{grid-template-columns:1fr;padding:16px}.infobox{order:2}.wiki-sections{order:1}.wiki-title{font-size:21px}}.category-list{display:flex;align-items:center;gap:7px;flex-wrap:wrap;margin:14px 0 0}.timeline-head{display:flex;align-items:center;justify-content:space-between}.badge{background:var(--soft);color:var(--teal);border-radius:20px;padding:6px 10px;font-size:11px;font-weight:800}.timeline{margin-top:22px}.year{display:grid;grid-template-columns:96px 20px 1fr;min-height:120px}.year-name{font-size:21px;color:var(--teal);font-weight:900;padding-top:7px;letter-spacing:-.05em}.rail{width:1px;background:#b8d1c8;position:relative}.rail:before{content:"";position:absolute;top:11px;left:-4px;width:9px;height:9px;border:2px solid var(--teal);background:var(--bg);border-radius:50%}.event{position:relative;margin:0 0 18px 22px;padding:18px 19px;border:1px solid var(--line);border-radius:14px;background:#fffefaad}.event:before{content:"";position:absolute;left:-27px;top:25px;width:8px;height:8px;border-radius:50%;background:var(--teal);box-shadow:0 0 0 4px var(--bg),0 0 0 5px #b8d1c8}.event-top{display:flex;gap:9px;align-items:center;margin-bottom:8px}.event-date{font-size:11px;color:var(--teal);font-weight:900}.pill{font-size:10px;padding:4px 8px;border-radius:15px;background:#edf1ec;color:#788983}.event h3{font-size:17px;margin:0 0 6px}.event p{font-size:14px;line-height:1.75;color:#657570;margin:0 0 4px}.event .small{font-size:12px;color:#8b9793}.link{border:0;background:none;color:var(--teal);font-size:11px;font-weight:900;padding:7px 0 0}.empty{text-align:center;padding:42px 20px;color:var(--muted)}.empty strong{display:block;color:var(--ink);font-size:17px;margin-bottom:6px}.empty p{font-size:13px;margin:0 0 18px}.future{display:flex;align-items:center;justify-content:space-between;gap:20px;padding:24px 26px;border-radius:18px;background:#e6f0eb}.future h2{font-size:19px;margin:0 0 7px}.future p{font-size:13px;color:#668079;margin:0}.ai{padding:25px}.ai-intro{color:var(--muted);font-size:14px;line-height:1.8;margin:0 0 16px}.note{width:100%;min-height:210px;resize:vertical;padding:15px;border-radius:12px;border:1px solid #d1dfd8;background:#fbfcf9;outline:0;line-height:1.8;color:var(--ink)}.note:focus,input:focus,textarea:focus{border-color:#83b5a7;box-shadow:0 0 0 3px #176b6914}.ai-foot{display:flex;align-items:center;justify-content:space-between;gap:14px;margin-top:14px}.privacy{color:#84928d;font-size:11px}.form-card{padding:25px}.form{display:flex;flex-direction:column;gap:14px}.row{display:grid;grid-template-columns:1fr 1fr;gap:13px}label{display:flex;flex-direction:column;gap:6px;color:#61716c;font-size:14px;font-weight:800}.field-actions{display:flex;gap:7px;align-items:center}.field-actions input{min-width:0}.date-btn{flex:0 0 auto;padding:12px 14px;border:1px solid var(--line);border-radius:10px;background:var(--soft);color:var(--teal-dark);font-size:13px;font-weight:800;white-space:nowrap}input,.form textarea{width:100%;padding:11px 12px;border:1px solid #d5e0da;background:#fbfcf9;border-radius:10px;outline:0;color:var(--ink);font-weight:400;font-size:15px}.form textarea{min-height:92px;resize:vertical}.records{border-top:1px solid var(--line)}.record{display:flex;justify-content:space-between;align-items:center;gap:12px;padding:17px 2px;border-bottom:1px solid var(--line)}.record h3{margin:5px 0;font-size:16px}.record p{margin:0;color:var(--muted);font-size:13px}.record-actions{display:flex;gap:7px}.footer{width:min(calc(100% - 32px),980px);margin:auto;border-top:1px solid var(--line);padding:22px 0;color:#93a09a;font-size:10px;letter-spacing:.08em;display:flex;justify-content:space-between}.login{min-height:100vh;display:grid;place-items:center;padding:25px;text-align:center;background:radial-gradient(circle at 50% 25%,#eaf4ee,transparent 30rem),var(--bg)}.login-inner{max-width:500px}.login .brand{justify-content:center;transform:scale(1.4);margin-bottom:28px}.login h1{font-size:clamp(35px,8vw,60px);letter-spacing:-.08em;margin:0 0 17px}.login p{color:var(--muted);font-size:14px;line-height:1.9;margin:0 0 25px}.private{font-size:11px;color:#84928d;margin-top:15px}.hidden{display:none!important}@media(max-width:680px){.main{padding-top:38px}.hero{align-items:flex-start;flex-direction:column}.hero .btn{align-self:flex-start}.tabs{margin-top:36px}.ai,.form-card{padding:19px}.row{grid-template-columns:1fr}.ai-foot{align-items:stretch;flex-direction:column-reverse}.ai-foot .btn{width:100%}.year{grid-template-columns:60px 18px 1fr}.year-name{font-size:17px}.event{margin-left:17px;padding:16px}.event:before{left:-22px}.future{align-items:flex-start;flex-direction:column;padding:21px}.footer{flex-direction:column;gap:8px}.record{align-items:flex-start}}
 .settings-page{max-width:820px;margin:0 auto}.settings-card{padding:32px}.settings-copy h3,.setting-action h3{font-size:21px;margin:0 0 10px}.settings-copy p,.setting-action p{font-size:17px;line-height:1.9;color:#5f716b;margin:0 0 12px}.settings-actions{display:grid;gap:16px;margin-top:28px}.setting-action{padding:22px;border:1px solid var(--line);border-radius:15px;background:#fbfcf9}.setting-action .btn{margin-top:8px}.danger-box{border-color:#e4caca;background:#fffafa}.danger{color:var(--danger)!important}@media(max-width:680px){.settings-card{padding:20px}.settings-copy p,.setting-action p{font-size:16px}.settings-copy h3,.setting-action h3{font-size:19px}}
+
+.murmur-composer{padding:20px;margin-bottom:22px}
+.murmur-composer textarea{width:100%;min-height:64px;resize:vertical;padding:12px;border:1px solid #d5e0da;background:#fbfcf9;border-radius:10px;outline:0;line-height:1.7;font-size:15px}
+.murmur-foot{display:flex;justify-content:space-between;align-items:center;gap:10px;margin-top:10px}
+.murmur{padding:16px 18px;border:1px solid var(--line);border-radius:14px;background:#fffefaad;margin-bottom:10px}
+.murmur time{font-size:11px;color:var(--teal);font-weight:900}
+.murmur p{margin:6px 0 4px;line-height:1.8;color:#455a55;white-space:pre-wrap}
+.row-actions{display:flex;gap:4px;flex-wrap:wrap;align-items:center}
+.progress{height:8px;background:#e8efe9;border-radius:99px;overflow:hidden;margin:10px 0 4px}
+.progress i{display:block;height:100%;background:var(--teal);border-radius:99px;transition:width .3s}
+.progress-label{font-size:11px;color:var(--muted)}
+.quick-add{display:flex;gap:7px;margin-top:12px}
+.quick-add input{flex:1;min-width:0}
+.quick-add button{flex:0 0 auto}
+.prio{font-size:10px;font-weight:900;padding:2px 7px;border-radius:99px;margin-left:6px;vertical-align:1px}
+.prio-high{background:#f7e3e3;color:#aa4b4b}
+.prio-mid{background:#f3ead2;color:#8a6d1f}
+.prio-low{background:#e3ebf5;color:#4a6a8a}
+.todo-due.overdue{color:var(--danger);font-weight:900}
+.todo-due.today{font-weight:900}
+.item-edit{display:grid;gap:8px;padding:12px;border:1px solid var(--line);border-radius:12px;background:#fbfcf9;margin:6px 0}
+.item-edit .row2{display:grid;grid-template-columns:1fr 1fr 1fr;gap:8px}
+select{width:100%;padding:11px 12px;border:1px solid #d5e0da;background:#fbfcf9;border-radius:10px;outline:0;color:var(--ink);font-size:15px}
+.toc{border:1px solid var(--line);background:#fbfcf9;border-radius:6px;padding:14px 18px;margin:0 22px 6px}
+.toc h3{margin:0 0 8px;font-size:14px}
+.toc ol{margin:0;padding-left:22px;line-height:1.9;font-size:14px}
+.toc a{color:var(--teal);text-decoration:none}
+.wiki-foot{padding:14px 22px;border-top:1px solid var(--line);color:var(--muted);font-size:12px;line-height:1.9}
+@media(max-width:680px){.toc{margin:0 16px 6px}.item-edit .row2{grid-template-columns:1fr}}
+
+.chip-row{display:flex;align-items:center;gap:6px;flex-wrap:wrap;margin-top:8px}
+.chip-label{font-size:12px;color:var(--muted);font-weight:800;min-width:44px}
+.chip{border:1px solid var(--line);background:var(--paper);color:var(--muted);border-radius:99px;padding:7px 12px;font-size:13px;font-weight:800;cursor:pointer}
+.chip.on{background:var(--teal);border-color:var(--teal);color:#fff}
+.chip-row input[type="date"],.chip-row input[type="time"]{width:auto;padding:7px 9px;font-size:13px}
+.quick-add-form{margin-top:12px}
+.search-box{display:flex;gap:8px;margin-bottom:26px}
+.search-box input{flex:1;min-width:0;padding:13px 15px;border-radius:12px}
+.search-result{padding:14px 18px;border:1px solid var(--line);border-radius:14px;background:var(--paper);margin-bottom:10px}
+.search-result p{margin:5px 0 0;line-height:1.75;color:#455a55;white-space:pre-wrap}
+.year-chips{display:flex;gap:6px;flex-wrap:wrap;margin:14px 0 4px}
+.year-chips a{text-decoration:none}
+body.font-large{zoom:1.12}
+html[data-theme="dark"]{--ink:#e6efea;--muted:#9db3aa;--line:#2c3d37;--paper:#16211d;--bg:#101714;--teal:#3fae9f;--teal-dark:#7fd1c2;--soft:#1d2f29;--sand:#2a2f28;--danger:#e08a8a;--shadow:0 16px 38px rgba(0,0,0,.35)}
+html[data-theme="dark"] body{background:radial-gradient(circle at 88% 2%,#1a2a24,transparent 30rem),var(--bg)}
+html[data-theme="dark"] .top{background:#101714e8;border-bottom-color:var(--line)}
+html[data-theme="dark"] .card,html[data-theme="dark"] .info,html[data-theme="dark"] .event,html[data-theme="dark"] .murmur{background:#16211d}
+html[data-theme="dark"] input,html[data-theme="dark"] .form textarea,html[data-theme="dark"] select,html[data-theme="dark"] .note,html[data-theme="dark"] .murmur-composer textarea{background:#101714;color:var(--ink);border-color:var(--line)}
+html[data-theme="dark"] .info p,html[data-theme="dark"] .list-items,html[data-theme="dark"] .todo-item-text,html[data-theme="dark"] .event p,html[data-theme="dark"] .search-result p{color:#b9c9c1}
+html[data-theme="dark"] .wiki-lead{color:#c4d4cc}
+html[data-theme="dark"] .infobox{background:#101714;border-color:var(--line)}
+html[data-theme="dark"] .infobox th{background:#1d2f29;color:#c4d4cc}
+html[data-theme="dark"] .infobox th,html[data-theme="dark"] .infobox td{border-top-color:var(--line)}
+html[data-theme="dark"] .wiki-section p{color:#b9c9c1}
+html[data-theme="dark"] .future{background:#1d2f29}
+html[data-theme="dark"] .future p{color:#9db3aa}
+html[data-theme="dark"] .toc{background:#101714}
+html[data-theme="dark"] .setting-action,html[data-theme="dark"] .item-edit{background:#101714}
+html[data-theme="dark"] .danger-box{background:#241616;border-color:#4a2c2c}
+html[data-theme="dark"] .icon{background:#16211d}
+html[data-theme="dark"] .pill{background:#22332c;color:#a9beb4}
+html[data-theme="dark"] .login{background:radial-gradient(circle at 50% 25%,#1a2a24,transparent 30rem),var(--bg)}
+html[data-theme="dark"] .btn.primary{color:#0b1512}
+html[data-theme="dark"] .chip.on{color:#0b1512}
+@media print{.top,.tabs,.hero .btn,.murmur-composer,.quick-add-form,.row-actions,.record-actions,.search-box,.footer,.link,.todo-delete,.chip-row{display:none!important}body{background:#fff}.main{padding:10px 0}}
+
+.main{padding:22px 0 116px}
+.top{padding:12px 0}
+.bottom-nav{position:fixed;left:0;right:0;bottom:0;z-index:50;display:flex;background:var(--paper);background:color-mix(in srgb,var(--paper) 92%,transparent);backdrop-filter:blur(14px);-webkit-backdrop-filter:blur(14px);border-top:1px solid var(--line);padding:6px 8px calc(6px + env(safe-area-inset-bottom))}
+.nav-item{flex:1;display:flex;flex-direction:column;align-items:center;gap:2px;padding:8px 0 6px;border:0;background:transparent;color:var(--muted);font-size:11px;font-weight:800;border-radius:14px;cursor:pointer}
+.nav-item .nav-icon{font-size:20px;line-height:1.1}
+.nav-item.on{color:var(--teal);background:var(--soft)}
+.page-head{margin:2px 0 20px}
+.page-head h1{font-size:28px;margin:0;letter-spacing:-.02em}
+.page-head p{color:var(--muted);margin:6px 0 0;line-height:1.7}
+.card{border-radius:20px}
+.btn{padding:13px 20px;border-radius:14px}
+.chip{padding:9px 14px}
+.icon{width:42px;height:42px}
+.section-head h2{font-size:21px}
+.wiki-article{border-radius:20px;overflow:hidden}
+.wiki-title{font-family:Georgia,"Hiragino Mincho ProN","Yu Mincho",serif}
+.welcome{padding:26px;margin-bottom:26px}
+.welcome h2{margin:0 0 8px;font-size:22px}
+.welcome p{color:var(--muted);line-height:1.85;margin:0 0 16px}
+html[data-theme="dark"] .bottom-nav{background:#101714e8}
+@media print{.bottom-nav{display:none!important}.main{padding-bottom:10px}}
+
+.storage-warning{border:1px solid #e3c98a;background:#fdf6e0;color:#7a5b12;border-radius:14px;padding:14px 16px;line-height:1.75;margin-bottom:20px;font-size:14px}
+html[data-theme="dark"] .storage-warning{background:#2e2a16;color:#e8d9a0;border-color:#5a4f24}
 </style>
 </head>
 <body>
@@ -16,15 +113,33 @@
 <script>
 (() => {
   const KEY = "myos-local-v1";
-  const initial = { notes:"", draft:"", sections:[], events:[], lists:[] };
+  const initial = { notes:"", draft:"", sections:[], events:[], lists:[], lastBackupAt:"", profileName:"", lead:"", murmurs:[], updatedAt:"", theme:"auto", fontLarge:false };
+  const SECTION_ORDER=["人物像","趣味","特技・学び","仕事・経歴","最近の活動","人間関係","これから","その他"];
+  const sectionOrderIndex=t=>{const i=SECTION_ORDER.indexOf(t);return i<0?SECTION_ORDER.length:i};
+  const SECTION_RENAME={"趣味・好きなもの":"趣味","仕事・活動":"仕事・経歴","配信・活動":"最近の活動","日々のこと":"最近の活動","考え方・大切にしていること":"人物像","外見・変化":"人物像","学び":"特技・学び","最近のメモ":"その他"};
+  let storageOK = true;
+  try{localStorage.setItem("__myos_test__","1");localStorage.removeItem("__myos_test__")}catch{storageOK=false}
   let data = load();
+  if(navigator.storage&&navigator.storage.persist)navigator.storage.persist().catch(()=>{});
   let view = "home";
   let editing = null;
   let holdEmptyDraft = false;
   const todayISO=()=>{const d=new Date();return `${d.getFullYear()}-${String(d.getMonth()+1).padStart(2,"0")}-${String(d.getDate()).padStart(2,"0")}`};
   const clockText=()=>{const d=new Date();return `${String(d.getHours()).padStart(2,"0")}:${String(d.getMinutes()).padStart(2,"0")}`};
+  const jpDateText=()=>{const d=new Date();return `${d.getFullYear()}年${d.getMonth()+1}月${d.getDate()}日`};
   let form = {date:todayISO(),time:"",title:"",category:"",summary:"",detail:""};
   let editingList = null;
+  let editingSection = null;
+  let sectionForm = {title:"",content:""};
+  let editingMurmur = null;
+  let editingItem = null;
+  let itemForm = {text:"",dueDate:"",dueTime:"",priority:"",repeat:""};
+  let quickDrafts = {};
+  let murmurDraft = "";
+  let murmurEditDraft = "";
+  let searchQuery = "";
+  let timelineFilter = "";
+  let showDoneLists = {};
   let listForm = {title:"",items:""};
   const esc = s => String(s ?? "").replace(/[&<>"']/g, c => ({"&":"&amp;","<":"&lt;",">":"&gt;","\"":"&quot;","'":"&#39;"}[c]));
   const uid = () => Date.now().toString(36)+Math.random().toString(36).slice(2,7);
@@ -40,12 +155,24 @@
     if(/今日/.test(raw))return todayISO();
     return "";
   }
-  function migrateLists(lists){return (lists||[]).map(l=>({...l,items:(l.items||[]).map(item=>typeof item==="string"?{id:uid(),text:item,done:false,due:parseListDue(item)}:{id:item.id||uid(),text:String(item.text??item.title??"").trim(),done:!!item.done,due:item.due||parseListDue(item.text||"")}).filter(item=>item.text)}))}
+  function migrateLists(lists){return (lists||[]).map(l=>({...l,items:(l.items||[]).map(item=>typeof item==="string"?{id:uid(),text:item,done:false,due:parseListDue(item),priority:""}:{id:item.id||uid(),text:String(item.text??item.title??"").trim(),done:!!item.done,due:item.due||parseListDue(item.text||""),priority:item.priority||"",repeat:item.repeat||""}).filter(item=>item.text)}))}
   function listItems(l){return migrateLists([l])[0].items}
   function dueLabel(due){if(!due)return "";const m=String(due).match(/^(\d{4})-(\d{2})-(\d{2})(?:\s+(\d{2}:\d{2}))?/);return m?`期限 ${m[1]}年${Number(m[2])}月${Number(m[3])}日${m[4]?` ${m[4]}`:""}`:`期限 ${due}`}
-  function sortTodoItems(items){return [...items].sort((a,b)=>Number(a.done)-Number(b.done)||(a.due||"9999").localeCompare(b.due||"9999"))}
-  function load(){try{const x={...initial,...JSON.parse(localStorage.getItem(KEY)||"{}")} ;x.lists=migrateLists(x.lists);return x;}catch{return {...initial}}}
-  function save(){ try{data.updatedAt=todayISO();localStorage.setItem(KEY,JSON.stringify(data));}catch{} }
+  function sortTodoItems(items){return [...items].sort((a,b)=>Number(a.done)-Number(b.done)||((PRIO_RANK[a.priority||""]??3)-(PRIO_RANK[b.priority||""]??3))||(a.due||"9999").localeCompare(b.due||"9999"))}
+  function migrateSections(sections){
+    const merged=[];
+    for(const s of sections||[]){
+      if(!s||typeof s.title!=="string")continue;
+      const title=SECTION_RENAME[s.title]||s.title;
+      const found=merged.find(x=>x.title===title);
+      const lines=String(s.content||"").split(/\n+/).map(x=>x.trim()).filter(Boolean);
+      if(found){found.content=[...new Set([...found.content.split(/\n+/).filter(Boolean),...lines])].join("\n")}
+      else merged.push({title,content:[...new Set(lines)].join("\n")});
+    }
+    return merged.sort((a,b)=>sectionOrderIndex(a.title)-sectionOrderIndex(b.title));
+  }
+  function load(){try{const x={...initial,...JSON.parse(localStorage.getItem(KEY)||"{}")} ;x.lists=migrateLists(x.lists);x.sections=migrateSections(x.sections);if(!Array.isArray(x.murmurs))x.murmurs=[];if(!x.updatedAt)x.updatedAt=new Date().toISOString();return x;}catch{return {...initial,updatedAt:new Date().toISOString()}}}
+  function save(){ data.updatedAt=new Date().toISOString(); try{localStorage.setItem(KEY,JSON.stringify(data));storageOK=true}catch{storageOK=false} }
   function eraText(y){y=Number(y);if(y>=2019)return "令和"+(y-2018);if(y>=1989)return "平成"+(y-1988);if(y>=1926)return "昭和"+(y-1925);if(y>=1912)return "大正"+(y-1911);if(y>=1868)return "明治"+(y-1867);return ""}
   function normalizeEventDate(value, fallbackTime=""){
     const raw=String(value??"").trim().replace(/[Tt]/," ");
@@ -83,28 +210,49 @@
   }
   function year(v){return v.slice(0,4)}
   function icon(name){return ({plus:"＋",edit:"編集",trash:"削除",spark:"✦",book:"▤",calendar:"◷",shield:"▣",back:"←",save:"保存"}[name]||"")}
+  function applyTheme(){const t=data.theme||"auto";const dark=t==="dark"||(t==="auto"&&window.matchMedia&&window.matchMedia("(prefers-color-scheme: dark)").matches);document.documentElement.dataset.theme=dark?"dark":"light";document.body.classList.toggle("font-large",!!data.fontLarge)}
   function render(){
+    applyTheme();
     document.title = "My OS — Personal Memory OS";
-    if(view === "manage" && !data.draft && !holdEmptyDraft){data.draft=`${todayISO()} ${clockText()} `;save()}
+    
     document.getElementById("app").innerHTML = view === "login" ? loginHTML() : appHTML();
     bind();
   }
   function loginHTML(){return `<main class="login"><div class="login-inner"><div class="brand"><i></i><b><span>My OS</span></b></div><p class="eyebrow">PERSONAL MEMORY OS</p><h1>自分の記録を、<br>自分のOSに。</h1><p>このMy OSはサーバーへ送信せず、<br>この端末のブラウザにだけ保存されます。</p><button class="btn primary" data-action="enter">My OSを開く　→</button><div class="private">${icon("shield")} DEVICE ONLY / PRIVATE BY DEFAULT</div></div></main>`}
   function appHTML(){
-    const manage=view === "manage";
-    const settings=view === "settings";
     const sections = data.sections || [];
     const events=[...(data.events||[])].sort((a,b)=>b.date.localeCompare(a.date)||(b.time||"").localeCompare(a.time||"")||b.id.localeCompare(a.id));
-    return `<div class="shell"><header class="top"><button class="brand" data-action="home" aria-label="My OSホーム"><i></i><b><span>My OS</span></b></button><div class="top-actions"><button class="icon" data-action="settings" title="設定を開く">⚙</button></div></header><main class="main"><section class="hero"><div><p class="eyebrow">PERSONAL MEMORY OS</p><h1>${settings?"設定":manage?"My OSを育てる":"自分の記録"}</h1><p>${settings?"保存・読み込み・データ管理を行います。":manage?"思いついたことを置いて、My OSに整理してもらう。":"過去・現在・未来を、自分の言葉で。"}</p></div><button class="btn soft" type="button" data-action="${settings?"home":"toggle"}">${settings?"← タイムラインへ":manage?icon("book")+" 年表を見る":icon("edit")+" My OSに書き足す"}</button></section><nav class="tabs"><button class="${!manage?"on":""}" data-action="home">◷　タイムライン</button><button class="${manage?"on":""}" data-action="manage">✦　My OSを育てる</button></nav>${settings?settingsHTML():manage?manageHTML(sections,events):homeHTML(sections,events)}</main><footer class="footer"><span>My OS — 自分の記録・変化・未来</span><span>${icon("shield")} DEVICE ONLY / PRIVATE</span></footer></div>`;
+    const content=view==="write"?writeHTML()
+      :view==="todo"?todoPageHTML()
+      :view==="timeline"?timelinePageHTML(events)
+      :view==="settings"?settingsHTML(sections)
+      :homeHTML(sections,events);
+    const navItem=(v,icon,label)=>`<button type="button" class="nav-item ${view===v?"on":""}" data-action="nav-${v}"><span class="nav-icon">${icon}</span><span>${label}</span></button>`;
+    return `<div class="shell"><header class="top"><button class="brand" data-action="nav-home" aria-label="My OSホーム"><i></i><b><span>My OS</span></b></button><div class="top-actions"><button class="icon" data-action="theme" title="明るさ切替">🌙</button></div></header><main class="main">${storageOK?"":`<div class="storage-warning">⚠ この開き方では記録が保存されません。ファイルを保存してSafariで開き、ホーム画面に追加して使ってください。記録は設定の「バックアップをコピー」で保管できます。</div>`}${content}</main><nav class="bottom-nav">${navItem("home","⌂","ホーム")}${navItem("write","✎","記録")}${navItem("todo","☷","Todo")}${navItem("timeline","◷","年表")}${navItem("settings","⚙","設定")}</nav></div>`;
   }
-  function settingsHTML(){return `<div class="settings-page"><section class="card settings-card"><div class="section-head"><div class="mark">⚙</div><div><p class="eyebrow">MY OS SETTINGS</p><h2>設定</h2></div></div><div class="settings-copy"><h3>このアプリについて</h3><p>My OSは、自分の言葉で人生の記録を残し、年表・プロフィール・リストとして整理していく個人用アプリです。</p><p>データはこの端末のブラウザ内に保存されます。サーバーへ自動送信されない、個人用の記録ツールです。</p></div><div class="settings-actions"><div class="setting-action"><h3>バックアップを保存</h3><p>現在の記録をJSONファイルとして端末に保存します。機種変更や予備保存に使えます。</p><button class="btn primary" type="button" data-action="export">↓ ファイルに保存する</button></div><div class="setting-action"><h3>バックアップを読み込む</h3><p>保存したJSONファイルを選択して、記録を戻します。現在のデータは読み込んだ内容に置き換わります。</p><button class="btn soft" type="button" data-action="import">↑ ファイルを選択して読み込む</button><input id="backup-file" type="file" accept="application/json" style="display:none"><div class="setting-action"><h3>既存の年表を整える</h3><p>登録済みの年表も、表記を校正し、同じ内容の重複を整理します。</p><button class="btn soft" type="button" data-action="recorrect">✦ 年表を一括再校正する</button></div></div><div class="setting-action danger-box"><h3>全データを削除</h3><p>プロフィール、年表、リストを端末からすべて削除します。必要な場合は先にバックアップを保存してください。</p><button class="btn ghost danger" type="button" data-action="clear">× 全データを削除する</button></div></div></section></div>`}
+  function settingsHTML(sections){return `<div class="settings-page">${pageHead("設定","プロフィール・表示・バックアップの管理です。")}${profileEditorHTML()}${sectionManagerHTML(sections)}<section class="card settings-card"><div class="section-head"><div class="mark">⚙</div><div><p class="eyebrow">MY OS SETTINGS</p><h2>設定</h2></div></div><div class="settings-copy"><h3>このアプリについて</h3><p>My OSは、自分の言葉で人生の記録を残し、年表・プロフィール・リストとして整理していく個人用アプリです。</p><p>データはこの端末のブラウザ内に保存されます。サーバーへ自動送信されない、個人用の記録ツールです。</p></div><div class="settings-actions"><div class="setting-action"><h3>バックアップを保存</h3><p>現在の記録をJSONファイルとして端末に保存します。機種変更や予備保存に使えます。</p>${data.lastBackupAt?`<p>最後に保存した日：${new Date(data.lastBackupAt).toLocaleDateString("ja-JP")}</p>`:`<p>まだバックアップを保存していません。</p>`}<button class="btn primary" type="button" data-action="export">↓ ファイルに保存する</button></div><div class="setting-action"><h3>バックアップを読み込む</h3><p>保存したJSONファイルを選択して、記録を戻します。現在のデータは読み込んだ内容に置き換わります。</p><button class="btn soft" type="button" data-action="import">↑ ファイルを選択して読み込む</button><input id="backup-file" type="file" accept="application/json" style="display:none"></div><div class="setting-action"><h3>バックアップをコピー／貼り付け</h3><p>ファイル保存ができないときは、こちらを使ってください。コピーした文字列をメモアプリなどに保管し、戻すときは貼り付けて読み込みます。</p><button class="btn soft" type="button" data-action="export-copy">バックアップをコピーする</button><textarea id="backup-paste" placeholder="ここにバックアップの文字列を貼り付け" style="width:100%;min-height:72px;margin-top:10px;padding:11px 12px;border:1px solid var(--line);background:var(--paper);color:var(--ink);border-radius:10px"></textarea><button class="btn soft" type="button" data-action="import-paste" style="margin-top:8px">貼り付けた内容を読み込む</button></div><div class="setting-action"><h3>既存の年表を整える</h3><p>登録済みの年表も、表記を校正し、同じ内容の重複を整理します。</p><button class="btn soft" type="button" data-action="recorrect">✦ 年表を一括再校正する</button></div><div class="setting-action"><h3>表示</h3><p>明るさと文字の大きさを変更できます。印刷・PDF保存もできます。</p><div class="chip-row"><span class="chip-label">明るさ</span><button type="button" class="chip ${data.theme==="auto"?"on":""}" data-theme-set="auto">自動</button><button type="button" class="chip ${data.theme==="light"?"on":""}" data-theme-set="light">明るい</button><button type="button" class="chip ${data.theme==="dark"?"on":""}" data-theme-set="dark">暗い</button></div><div class="chip-row"><span class="chip-label">文字</span><button type="button" class="chip ${!data.fontLarge?"on":""}" data-action="font-normal">標準</button><button type="button" class="chip ${data.fontLarge?"on":""}" data-action="font-large">大きめ</button></div><button class="btn soft" type="button" data-action="print">印刷・PDF保存</button></div><div class="setting-action danger-box"><h3>全データを削除</h3><p>プロフィール、年表、リストを端末からすべて削除します。必要な場合は先にバックアップを保存してください。</p><button class="btn ghost danger" type="button" data-action="clear">× 全データを削除する</button></div></div></section></div>`}
   function sectionCards(sections){return sections.length?`<section class="section"><div class="section-head"><div class="mark">✦</div><div><p class="eyebrow">My OS PROFILE</p><h2>いまの自分</h2></div></div><div class="grid">${sections.map(s=>`<article class="info"><h3>${esc(s.title)}</h3><p>${esc(displaySectionText(s.content))}</p></article>`).join("")}</div></section>`:""}
   function timelineHTML(events){
     if(!events.length)return "";
     const groups={};events.forEach(e=>(groups[year(e.date)]??=[]).push(e));
-    return `<div class="timeline">${Object.entries(groups).map(([y,items])=>`<div class="year"><div class="year-name">${dateText(y)}</div><div class="rail"></div><div>${items.map(e=>{const auto=e.category==="自動整理";return `<article class="event"><div class="event-top">${e.time?`<span class="event-date">◷ ${esc(e.time)}</span>`:""}${!auto&&e.category?`<span class="pill">${esc(e.category)}</span>`:""}</div><h3>${esc(e.title)}</h3>${!auto&&e.summary?`<p>${esc(e.summary)}</p>`:""}${!auto&&e.detail?`<p class="small">${esc(e.detail)}</p>`:""}<div class="event-actions"><button type="button" class="link" data-edit="${e.id}" aria-label="${esc(e.title)}を編集">編集する　›</button><button type="button" class="link" data-delete="${e.id}" aria-label="${esc(e.title)}を削除">削除する　×</button></div></article>`}).join("")}</div></div>`).join("")}</div>`;
+    return `<div class="timeline">${Object.entries(groups).map(([y,items])=>`<div class="year" id="year-${y}"><div class="year-name">${dateText(y)}</div><div class="rail"></div><div>${items.map(e=>{const auto=e.category==="自動整理";return `<article class="event"><div class="event-top">${e.time?`<span class="event-date">◷ ${esc(e.time)}</span>`:""}${!auto&&e.category?`<span class="pill">${esc(e.category)}</span>`:""}</div><h3>${esc(e.title)}</h3>${!auto&&e.summary?`<p>${esc(e.summary)}</p>`:""}${!auto&&e.detail?`<p class="small">${esc(e.detail)}</p>`:""}<div class="event-actions"><button type="button" class="link" data-edit="${e.id}" aria-label="${esc(e.title)}を編集">編集する　›</button><button type="button" class="link" data-delete="${e.id}" aria-label="${esc(e.title)}を削除">削除する　×</button></div></article>`}).join("")}</div></div>`).join("")}</div>`;
   }
-  const polishRecordText=value=>String(value||"").replace(/\s+/g," ").replace(/^[\s、:：]+|[。！？]+$/g,"").trim().replace(/しごと\s*(?:を)?\s*(?:やめた|辞めた|やめる)|仕事\s*(?:を)?\s*(?:やめた|辞めた|やめる)|退職した/g,"退職").replace(/すきびとけっこんしたよ?|好きな人と結婚したよ?|好きな人と結婚した/g,"好きな人と結婚").replace(/けっこんしたよ?|結婚したよ?|結婚(?:を)?\s*(?:した|する)/g,"結婚").replace(/離婚(?:を)?\s*した/g,"離婚").replace(/(?:仕事を始めた|働き始めた|就職した)/g,"就職").replace(/入社した/g,"入社").replace(/転職した/g,"転職").replace(/引っ?越した|引越した/g,"引っ越し").replace(/子どもが生まれた|出産した/g,"出産").replace(/生まれた/g,"誕生").replace(/亡くなった/g,"死去").replace(/(?:学校を)?卒業した/g,"卒業").replace(/(?:学校に|大学に|高校に)?入学した/g,"入学").replace(/家を買った/g,"住宅購入").replace(/資格を取った|資格を取得した/g,"資格取得").replace(/してた/g,"していた").replace(/してる/g,"している").replace(/やってた/g,"やっていた");
+  const proofreadText=value=>String(value||"")
+    .replace(/[Ａ-Ｚａ-ｚ０-９]/g,c=>String.fromCharCode(c.charCodeAt(0)-0xFEE0))
+    .replace(/[^\S\n]+/g," ")
+    .replace(/。{2,}/g,"。").replace(/、{2,}/g,"、").replace(/[!！]{2,}/g,"！").replace(/[?？]{2,}/g,"？")
+    .replace(/こんにちわ/g,"こんにちは").replace(/こんばんわ/g,"こんばんは").replace(/すいません/g,"すみません")
+    .replace(/ありがと(?!う)/g,"ありがとう").replace(/おはよ(?!う)/g,"おはよう")
+    .replace(/やっぱり/g,"やはり").replace(/やっぱ/g,"やはり").replace(/めっちゃ/g,"とても")
+    .replace(/死ね|死んでしまえ|殺してやる|殺す|くそ|クソ|糞|ちくしょう|畜生|ふざけるな|てめえ|てめぇ|だまれ|黙れ/g,"")
+    .replace(/バカ|馬鹿|ばか|アホ|あほ/g,"愚か")
+    .replace(/うざい|ウザい|きもい|キモい/g,"苦手")
+    .replace(/むかつく|ムカつく/g,"腹が立つ")
+    .replace(/うるせえ|うるせぇ/g,"うるさい").replace(/すげえ|すげぇ/g,"すごい").replace(/やべえ|やべぇ/g,"やばい").replace(/じゃねえ|じゃねぇ/g,"じゃない")
+    .replace(/ました/g,"た").replace(/でした/g,"だった").replace(/生まれです/g,"誕生")
+    .replace(/だよ(?=\n|$)/g,"だ").replace(/だね(?=\n|$)/g,"だ")
+    .replace(/^[\s、:：]+|[。！？]+$/g,"").trim();
+  const polishRecordText=value=>proofreadText(value).replace(/しごと\s*(?:を)?\s*(?:やめた|辞めた|やめる)|仕事\s*(?:を)?\s*(?:やめた|辞めた|やめる)|退職した/g,"退職").replace(/すきびとけっこんしたよ?|好きな人と結婚したよ?|好きな人と結婚した/g,"好きな人と結婚").replace(/けっこんしたよ?|結婚したよ?|結婚(?:を)?\s*(?:した|する)/g,"結婚").replace(/離婚(?:を)?\s*した/g,"離婚").replace(/(?:仕事を始めた|働き始めた|就職した)/g,"就職").replace(/入社した/g,"入社").replace(/転職した/g,"転職").replace(/引っ?越した|引越した/g,"引っ越し").replace(/子どもが生まれた|出産した/g,"出産").replace(/生まれた/g,"誕生").replace(/亡くなった/g,"死去").replace(/(?:学校を)?卒業した/g,"卒業").replace(/(?:学校に|大学に|高校に)?入学した/g,"入学").replace(/家を買った/g,"住宅購入").replace(/資格を取った|資格を取得した/g,"資格取得").replace(/してた/g,"していた").replace(/してる/g,"している").replace(/やってた/g,"やっていた");
   const eventTitle=value=>{
     let text=polishRecordText(value).replace(/(?:明治|大正|昭和|平成|令和)(?:元|\d+)年|\d{4}年(?:-\d{2}-\d{2})?|\d+年前|去年|一昨年/g," ").replace(/(?:^|\s)(?:[01]?\d|2[0-3]):[0-5]\d(?=\s|$)/g," ").replace(/^(?:今日は|今日|本日は|本日|昨日|一昨日)\s*/g,"").replace(/^[にでのはがを]+|[にでのはがを]+$/g,"").replace(/\s+/g," ").trim();
     if(/好きな人と結婚/.test(text))return "好きな人と結婚";
@@ -125,7 +273,7 @@
     return first.slice(0,60)||"記録";
   };
   const displaySectionText=value=>polishRecordText(value).replace(/(?:明治|大正|昭和|平成|令和)(?:元|\d+)年|\d{4}年(?:-\d{2}-\d{2})?/g,"").replace(/^[にでのはがを]+/,"").trim();
-  const LIFE_EVENT_RE=/就職|入社|退職|辞職|転職|異動|昇進|独立|起業|開業|仕事を始め|働き始め|結婚|入籍|婚約|離婚|交際を始め|付き合い始め|引っ越し|引越し|転居|移住|上京|帰郷|入学|卒業|留学|資格取得|資格を取|出産|子どもが生まれ|誕生|成人|受賞|手術|入院|退院|大きな病気|家を買|住宅購入|亡くな|死去/;
+  const LIFE_EVENT_RE=/就職|入社|退職|辞職|転職|異動|昇進|独立|起業|開業|仕事を始め|働き始め|結婚|入籍|婚約|離婚|交際を始め|付き合い始め|引っ越し|引越し|転居|移住|上京|帰郷|入学|卒業|留学|資格取得|資格を取|出産|子どもが生まれ|誕生|成人|受賞|手術|入院|退院|大きな病気|家を買|住宅購入|亡くな|死去|生まれ|進学|転校|合格/;
   const isLifeEventText=value=>LIFE_EVENT_RE.test(polishRecordText(value));
   function mergeSections(existing,incoming){
     const merged=(existing||[]).map(s=>({...s}));
@@ -136,36 +284,338 @@
       const oldLines=String(found.content||"").split(/\n+/).map(x=>polishRecordText(x)).filter(Boolean);
       found.content=[...new Set([...oldLines,...lines])].join("\n");
     }
-    return merged;
+    return merged.sort((a,b)=>sectionOrderIndex(a.title)-sectionOrderIndex(b.title));
   }
-  function wikiSectionText(sections,titles){const lines=(sections||[]).filter(s=>titles.includes(s.title)).flatMap(s=>String(displaySectionText(s.content)||"").split(/\n+/)).map(x=>polishRecordText(x)).filter(Boolean);return [...new Set(lines)].join("\n")||"（情報なし）"}
-  function wikiArticle(sections,events){const updated=data.updatedAt||todayISO();const overview=polishRecordText(data.notes||"").split(/[。！？]/).map(x=>x.trim()).filter(Boolean).slice(0,3).join("。")||"（情報なし）";const blocks=[["概要",overview],["基本情報",wikiSectionText(sections,["基本情報","プロフィール"])],["経歴・背景",wikiSectionText(sections,["経歴・背景","仕事・活動","暮らし"])],["現在の関心・活動",wikiSectionText(sections,["仕事・活動","配信・活動","学び","これから"])],["趣味・日常",wikiSectionText(sections,["趣味・好きなもの","日々のこと","外見・変化"])],["人物像・思考傾向",wikiSectionText(sections,["考え方・大切にしていること","性格","人物像"])],["関連リンク",data.links?String(data.links):"（情報なし）"],["更新履歴",`最終反映日：${updated}`]];const body=blocks.map(([title,text])=>`<details class="wiki-section" open><summary>${esc(title)}</summary><p>${esc(text)}</p></details>`).join("");return `<section class="section card wiki-article"><div class="wiki-title">My OS — 個人Wikipedia</div><p class="wiki-lead">本人が明示した記録だけをもとに、過去・現在・未来を整理しています。記録が追加・編集・削除されると、このページも自動的に再構成されます。</p><div class="wiki-columns"><aside class="infobox"><h3>基本情報</h3><table><tbody><tr><th>年表</th><td>${events.length}件</td></tr><tr><th>更新日</th><td>${updated}</td></tr><tr><th>情報源</th><td>本人の記録</td></tr></tbody></table></aside><article class="wiki-sections">${body}</article></div></section>`}
-  function listCards(){const lists=data.lists||[];if(!lists.length)return "";return `<section class="section"><div class="section-head"><div class="mark">☷</div><div><p class="eyebrow">MY OS TODO</p><h2>Todoリスト</h2><p class="ai-intro">読みたい本、観たい映画、買うもの、やりたいことを管理します。項目を完了すると横線が入り、期限を書けば期限順に並びます。</p></div></div><div class="grid">${lists.map(l=>{const items=sortTodoItems(listItems(l));return `<article class="info list-card"><h3>${esc(l.title)}</h3><ul class="todo-list">${items.map(item=>`<li class="todo-item ${item.done?"done":""}"><input type="checkbox" data-list-toggle="${l.id}" data-item-id="${item.id}" ${item.done?"checked":""} aria-label="${esc(item.text)}を完了にする"><div class="todo-item-body"><div class="todo-item-text">${esc(item.text)}</div>${item.due?`<span class="todo-due">${esc(dueLabel(item.due))}</span>`:""}</div><button type="button" class="todo-delete" data-list-item-delete="${l.id}" data-item-id="${item.id}" aria-label="${esc(item.text)}を削除">×</button></li>`).join("")}</ul><div class="record-actions"><button class="icon" type="button" data-list-edit="${l.id}">✎ 編集</button><button class="icon" type="button" data-list-delete="${l.id}">× リスト削除</button></div></article>`}).join("")}</div></section>`}
-  function categorySummary(events){const cats=[...new Set(events.map(e=>e.category).filter(c=>c&&c!=="自動整理"))];return cats.length?`<div class="category-list"><span class="privacy">カテゴリ：</span>${cats.map(c=>`<span class="pill">${esc(c)}</span>`).join("")}</div>`:""}
-  function homeHTML(sections,events){return `<div class="home">${wikiArticle(sections,events)}${listCards()}<section class="section"><div class="timeline-head"><div><p class="eyebrow">LIFE TIMELINE</p><h2>これまでの記録</h2></div><span class="badge">${events.length}件</span></div>${categorySummary(events)}${timelineHTML(events)}</section></div>`}
-  function listManagerHTML(){const lists=data.lists||[];const f=listForm;const cards=lists.map(l=>{const items=listItems(l);const done=items.filter(x=>x.done).length;const detailItems=items.map(item=>{const due=String(item.due||"").match(/^(\d{4}-\d{2}-\d{2})(?:\s+(\d{2}:\d{2}))?$/);return `<div class="todo-item-editor" data-list-item-editor="${l.id}" data-item-id="${item.id}" style="padding:12px 0;border-top:1px solid var(--line)"><label style="font-size:14px">項目<input data-list-item-text value="${esc(item.text)}"></label><div style="display:flex;gap:8px;flex-wrap:wrap;margin-top:8px"><label style="flex:1;min-width:145px;font-size:13px">日付<input type="date" data-list-item-date value="${due?due[1]:""}"></label><label style="flex:1;min-width:110px;font-size:13px">時間<input type="time" data-list-item-time value="${due&&due[2]?due[2]:""}"></label><button class="btn soft" type="button" data-list-item-save="${l.id}" data-item-id="${item.id}">この項目を保存</button></div></div>`}).join("");return `<article class="record" style="display:block"><div style="display:flex;justify-content:space-between;align-items:flex-start;gap:12px"><div><h3>${esc(l.title)}</h3><p>${done}/${items.length}項目完了</p></div><div class="record-actions"><button class="icon" type="button" data-list-edit="${l.id}">✎ 編集</button><button class="icon" type="button" data-list-delete="${l.id}">×</button></div></div><details style="margin-top:12px"><summary style="cursor:pointer;color:var(--teal);font-weight:800;padding:8px 0">項目を表示・日付・時間を変更</summary><div>${detailItems||'<p class="privacy">項目はありません。</p>'}</div></details></article>`}).join("");const cancel=editingList?'<button class="btn ghost" type="button" data-action="cancel-list">キャンセル</button>':'';return `<section class="card form-card"><div class="section-head"><div class="mark">☷</div><div><p class="eyebrow">MY OS TODO</p><h2>${editingList?"Todoリストを編集":"Todoリスト"}</h2></div></div><p class="ai-intro">読みたい本、観たい映画、買うもの、やりたいことを1行に1項目で入力してください。<br>「2027-01-10まで」「12月20日 18:00」など期限や日時を書けば表示・並び替えに使います。日時を書かなければ、年表とは別のメモ一覧として使えます。</p><form class="form" id="list-form"><label>リスト名<input required id="list-title" value="${esc(f.title)}" placeholder="例：読みたい本、観たい映画、買うもの"></label><label>項目<textarea required id="list-items" placeholder="1行に1項目\n例：小説を読む\n映画を見る\n12月20日までに本を買う">${esc(f.items)}</textarea></label><div style="display:flex;align-items:center;gap:8px;flex-wrap:wrap"><button class="btn primary" type="submit">${editingList?"保存する":"＋ Todoリストを追加"}</button><button class="date-btn" type="button" data-action="list-date">📅 日付</button><button class="date-btn" type="button" data-action="list-time">◷ 時間</button>${cancel}</div></form><div class="records">${cards||'<div class="empty">まだTodoリストはありません。</div>'}</div></section>`}
-  function manageHTML(sections,events){const f=form;return `<div class="manage"><section class="card ai"><div class="section-head"><div class="mark">✦</div><div><p class="eyebrow">LOCAL REFLECTION</p><h2>こんな自分だよ</h2></div></div><p class="ai-intro">思いついたまま書いてください。項目名は決めなくて大丈夫です。My OSが内容を見て、趣味・好きなもの・日々のこと・目標など、必要な場所へ整理します。</p><textarea id="notes" class="note" placeholder="例：最近は毎日ゲームをしている。小説もよく読む。新しいことを学ぶのも好き。\n\n年や日付を書けば、その内容は年表にも追加できます。">${esc(data.draft)}</textarea><div style="display:flex;gap:8px;flex-wrap:wrap;margin-top:10px"><button class="date-btn" type="button" data-action="note-date">📅 日付を入れる</button><button class="date-btn" type="button" data-action="note-time">◷ 時刻を入れる</button></div><div class="ai-foot"><span class="privacy">${icon("shield")} 入力はこの端末から出ません</span><button class="btn ghost" type="button" data-action="clear-notes">入力欄を空にする</button><button class="btn primary" data-action="reflect">✦ My OSに反映する</button></div><p class="privacy">外部AIなしで動くローカル整理です。あとからAIサービスを追加することもできます。</p></section>${sectionCards(sections)}${listManagerHTML()}<section class="card form-card"><div class="section-head"><div class="mark">◷</div><div><p class="eyebrow">TIMELINE EDITOR</p><h2>${editing?"記録を編集":"年表に直接追加"}</h2></div></div><form class="form" id="event-form"><div class="row"><label>年・日付<div class="field-actions"><input required id="date" value="${esc(f.date)}" placeholder="2026、2026-12-14、昭和60年"><button class="date-btn" type="button" data-action="today">📅 日付</button></div></label><label>時刻<div class="field-actions"><input id="time" type="time" value="${esc(f.time||"")}" step="60"><button class="date-btn" type="button" data-action="now">◷ 時刻</button></div></label></div><label>タイトル<input required id="title" value="${esc(f.title)}" placeholder="出来事のタイトル"></label><div class="row"><label>カテゴリ<input id="category" value="${esc(f.category)}" placeholder="例：趣味、学び、暮らし"></label><label>要約<input id="summary" value="${esc(f.summary)}" placeholder="短い説明"></label></div><label>詳細メモ<textarea id="detail" placeholder="あとから読み返したいこと">${esc(f.detail)}</textarea><div><button class="btn primary" type="submit">${editing?"保存する":"＋ 追加する"}</button>${editing?`<button class="btn ghost" type="button" data-action="cancel">キャンセル</button>`:""}</div></form></section><section class="section"><div class="section-head"><div class="mark">✎</div><div><p class="eyebrow">YOUR RECORDS</p><h2>登録済みの年表</h2></div></div><div class="records">${events.length?events.map(e=>`<article class="record"><div><span class="event-date">${dateText(e.date,e.time)}</span><h3>${esc(e.title)}</h3><p>${esc(eventNote(e)||"説明はまだありません")}</p></div><div class="record-actions"><button class="icon" data-edit="${e.id}">✎</button><button class="icon" data-delete="${e.id}">×</button></div></article>`).join(""):"<div class=\"empty card\">まだ記録はありません。</div>"}</div></section></div>`}
-  function bind(){const backupFile=document.getElementById("backup-file");if(backupFile)backupFile.onchange=()=>{const file=backupFile.files[0];if(!file)return;const reader=new FileReader();reader.onload=()=>{try{const x=JSON.parse(reader.result);if(!Array.isArray(x.events)||!Array.isArray(x.sections))throw Error();data={...initial,...x};save();render();alert("バックアップを読み込みました。")}catch{alert("My OSのバックアップとして読み込めませんでした。")}};reader.readAsText(file)};document.querySelectorAll("[data-action]").forEach(b=>b.addEventListener("click",e=>{e.preventDefault();action(b.dataset.action)}));const root=document.getElementById("app");if(root)root.onclick=e=>{const itemSave=e.target.closest("[data-list-item-save]");if(itemSave){saveListItem(itemSave.dataset.listItemSave,itemSave.dataset.itemId);return}const toggle=e.target.closest("[data-list-toggle]");if(toggle){toggleListItem(toggle.dataset.listToggle,toggle.dataset.itemId);return}const itemDelete=e.target.closest("[data-list-item-delete]");if(itemDelete){removeListItem(itemDelete.dataset.listItemDelete,itemDelete.dataset.itemId);return}const editButton=e.target.closest("[data-edit]");if(editButton){e.preventDefault();e.stopPropagation();edit(editButton.dataset.edit);return}const deleteButton=e.target.closest("[data-delete]");if(deleteButton){e.preventDefault();e.stopPropagation();remove(deleteButton.dataset.delete);return}};document.querySelectorAll("[data-list-edit]").forEach(b=>b.addEventListener("click",()=>editList(b.dataset.listEdit)));document.querySelectorAll("[data-list-delete]").forEach(b=>b.addEventListener("click",()=>removeList(b.dataset.listDelete)));const formEl=document.getElementById("event-form");if(formEl)formEl.addEventListener("submit",submit);const listEl=document.getElementById("list-form");if(listEl)listEl.addEventListener("submit",submitList);}
+  function profileName(){return (data.profileName||"").trim()}
+  function leadText(sections){
+    if((data.lead||"").trim())return data.lead.trim();
+    const name=profileName();
+    const firsts=sections.map(s=>displaySectionText(s.content).split("\n")[0]).filter(Boolean).slice(0,2);
+    const base=name?`${name}の記録ページ。`:"自分の記録を整理するための個人用ページ。";
+    return firsts.length?base+firsts.join("。")+"。":base+"思いついたことを書き足していくと、ここに整理されます。";
+  }
+  function fmtDateTime(iso){const d=new Date(iso);if(isNaN(d))return "";return `${d.getFullYear()}年${d.getMonth()+1}月${d.getDate()}日（${"日月火水木金土"[d.getDay()]}）${String(d.getHours()).padStart(2,"0")}:${String(d.getMinutes()).padStart(2,"0")}`}
+  function wikiArticle(sections,events){
+    const name=profileName();
+    const murmurs=data.murmurs||[];
+    if(!sections.length&&!data.notes&&!events.length&&!murmurs.length&&!name)return "";
+    const sorted=[...events].sort((a,b)=>a.date.localeCompare(b.date));
+    const latest=sorted[sorted.length-1];
+    const todoLeft=(data.lists||[]).reduce((n,l)=>n+listItems(l).filter(x=>!x.done).length,0);
+    const factRows=[
+      name?["名前",esc(name)]:null,
+      ["年表",`${events.length}件`],
+      sorted.length?["最古の記録",esc(dateText(sorted[0].date))]:null,
+      latest?["直近の出来事",`${esc(dateText(latest.date,latest.time))} ${esc(latest.title)}`]:null,
+      ["日々の記録",`${murmurs.length}件`],
+      ["残りのTodo",`${todoLeft}件`],
+    ].filter(Boolean).map(([k,v])=>`<tr><th>${k}</th><td>${v}</td></tr>`).join("");
+    const pickRows=["趣味","特技・学び","仕事・経歴","最近の活動"].map(t=>sections.find(s=>s.title===t)).filter(Boolean)
+      .map(s=>`<tr><th>${esc(s.title)}</th><td>${esc(displaySectionText(s.content)).split("\n")[0].slice(0,60)}</td></tr>`).join("");
+    const tocItems=[...sections.map((s,i)=>`<li><a href="#sec-${i}">${esc(s.title)}</a></li>`),
+      `<li><button type="button" class="link" data-action="nav-write">日々の記録</button></li>`,
+      `<li><button type="button" class="link" data-action="nav-todo">Todoリスト</button></li>`,
+      `<li><button type="button" class="link" data-action="nav-timeline">これまでの記録（年表）</button></li>`].join("");
+    const body=sections.length?sections.map((s,i)=>`<details class="wiki-section" id="sec-${i}" open><summary>${esc(s.title)}</summary><p>${esc(displaySectionText(s.content))}</p><div class="row-actions" style="margin:0 4px 14px"><button type="button" class="link" data-section-edit="${i}">編集する　›</button><button type="button" class="link" data-section-delete="${i}">削除する　×</button></div></details>`).join(""):"<p class=\"wiki-empty\">まだ本文はありません。My OSに書き足すと、ここに整理されます。</p>";
+    const cats=[...new Set(events.map(e=>e.category).filter(c=>c&&c!=="自動整理"))];
+    return `<section class="section card wiki-article"><div class="wiki-title">${name?esc(name):"My OS — 自分の記録"}</div><p class="wiki-lead">${esc(leadText(sections))}</p><div class="toc"><h3>目次</h3><ol>${tocItems}</ol></div><div class="wiki-columns"><aside class="infobox"><h3>${name?esc(name):"基本情報"}</h3><table><tbody>${factRows}${pickRows}</tbody></table></aside><article class="wiki-sections">${body}</article></div><div class="wiki-foot">${cats.length?`カテゴリ：${cats.map(c=>esc(c)).join("、")}<br>`:""}${data.updatedAt?`最終更新：${esc(fmtDateTime(data.updatedAt))}`:""}</div></section>`;
+  }
+  function profileEditorHTML(){
+    return `<section class="card form-card"><div class="section-head"><div class="mark">▤</div><div><p class="eyebrow">MY OS PROFILE</p><h2>名前と紹介文</h2></div></div>
+    <p class="ai-intro">Wikipedia風ページのタイトルと冒頭文です。空欄なら自動で作ります。</p>
+    <form class="form" id="profile-form">
+      <label>名前（ページのタイトル）<input id="profile-name" value="${esc(data.profileName||"")}" placeholder="例：浜田"></label>
+      <label>紹介文<textarea id="profile-lead" placeholder="空欄なら自動生成します">${esc(data.lead||"")}</textarea></label>
+      <div><button class="btn primary" type="submit">保存する</button></div>
+    </form></section>`;
+  }
+  function sectionManagerHTML(sections){
+    const f=sectionForm;
+    const rows=sections.map((s,i)=>`<article class="record"><div><h3>${esc(s.title)}</h3><p>${esc(displaySectionText(s.content)).split("\n")[0].slice(0,60)}</p></div><div class="record-actions"><button class="icon" type="button" data-section-edit="${i}">✎ 編集</button><button class="icon" type="button" data-section-delete="${i}">×</button></div></article>`).join("");
+    return `<section class="card form-card" id="section-manager"><div class="section-head"><div class="mark">✦</div><div><p class="eyebrow">PROFILE SECTIONS</p><h2>${editingSection!==null?"項目を編集":"プロフィールの項目"}</h2></div></div>
+    <p class="ai-intro">自動で追加された項目も、ここで直したり消したりできます。新しい項目も追加できます。</p>
+    <form class="form" id="section-form">
+      <label>項目名<input required id="section-title" value="${esc(f.title)}" placeholder="例：趣味"></label>
+      <label>内容<textarea required id="section-content" placeholder="1行に1つずつ書くと読みやすくなります">${esc(f.content)}</textarea></label>
+      <div style="display:flex;gap:8px;flex-wrap:wrap"><button class="btn primary" type="submit">${editingSection!==null?"保存する":"＋ 項目を追加"}</button>${editingSection!==null?`<button class="btn ghost" type="button" data-action="cancel-section">キャンセル</button>`:""}</div>
+    </form>
+    <div class="records">${rows||'<div class="empty">まだ項目はありません。</div>'}</div></section>`;
+  }
+  const PRIO_RANK={high:0,mid:1,low:2,"":3};
+  const PRIO_LABEL={high:"高",mid:"中",low:"低"};
+  const REPEAT_LABEL={daily:"毎日",weekly:"毎週",monthly:"毎月"};
+  function dueState(item){
+    if(!item.due||item.done)return "";
+    const d=item.due.slice(0,10),t=todayISO();
+    if(d<t)return "overdue";if(d===t)return "today";return "";
+  }
+  function presetDate(offset){const d=new Date();d.setDate(d.getDate()+offset);return `${d.getFullYear()}-${String(d.getMonth()+1).padStart(2,"0")}-${String(d.getDate()).padStart(2,"0")}`}
+  function quickDraft(listId){if(!quickDrafts[listId])quickDrafts[listId]={text:"",date:"",time:"",priority:""};return quickDrafts[listId]}
+  function dateChips(current,attr,listId){
+    const opts=[["","なし"],["0","今日"],["1","明日"],["3","3日後"],["7","1週間後"]];
+    return opts.map(([v,label])=>{
+      const val=v===""?"":presetDate(Number(v));
+      const on=current===val;
+      return `<button type="button" class="chip ${on?"on":""}" ${attr}="${listId}" data-value="${v}">${label}</button>`;
+    }).join("");
+  }
+  function prioChips(current,attr,listId){
+    return [["","なし"],["high","高"],["mid","中"],["low","低"]].map(([v,label])=>
+      `<button type="button" class="chip ${current===v?"on":""}" ${attr}="${listId}" data-value="${v}">${label}</button>`).join("");
+  }
+  function todoItemHTML(l,item){
+    if(editingItem&&editingItem.listId===l.id&&editingItem.itemId===item.id){
+      const f=itemForm;
+      return `<li class="todo-item"><form class="item-edit" id="item-edit-form" style="flex:1">
+        <input id="item-text" value="${esc(f.text)}" placeholder="項目">
+        <div class="chip-row"><span class="chip-label">📅 日付</span>${dateChips(f.dueDate,"data-item-date-preset",l.id)}</div>
+        <div class="row2">
+          <input id="item-due-date" type="date" value="${esc(f.dueDate)}">
+          <input id="item-due-time" type="time" value="${esc(f.dueTime)}">
+        </div>
+        <div class="chip-row"><span class="chip-label">優先度</span>${prioChips(f.priority,"data-item-prio",l.id)}</div>
+        <div class="chip-row"><span class="chip-label">繰り返し</span>${[["","なし"],["daily","毎日"],["weekly","毎週"],["monthly","毎月"]].map(([v,label])=>`<button type="button" class="chip ${f.repeat===v?"on":""}" data-item-repeat="${l.id}" data-value="${v}">${label}</button>`).join("")}</div>
+        <div class="row-actions"><button class="btn primary" type="submit" style="padding:10px 16px">保存する</button><button class="btn ghost" type="button" data-action="cancel-item">キャンセル</button></div>
+      </form></li>`;
+    }
+    const st=dueState(item);
+    return `<li class="todo-item ${item.done?"done":""}">
+      <input type="checkbox" data-list-toggle="${l.id}" data-item-id="${item.id}" ${item.done?"checked":""} aria-label="${esc(item.text)}を完了にする">
+      <div class="todo-item-body"><div class="todo-item-text">${esc(item.text)}${item.priority?`<span class="prio prio-${item.priority}">${PRIO_LABEL[item.priority]}</span>`:""}${item.repeat?`<span class="pill">↻ ${REPEAT_LABEL[item.repeat]}</span>`:""}</div>
+      ${item.due?`<span class="todo-due ${st}">${esc(dueLabel(item.due))}${st==="overdue"?"（期限切れ）":st==="today"?"（今日まで）":""}</span>`:""}</div>
+      <div class="row-actions">
+        <button type="button" class="link" data-item-up="${l.id}" data-item-id="${item.id}" aria-label="上へ">↑</button>
+        <button type="button" class="link" data-item-down="${l.id}" data-item-id="${item.id}" aria-label="下へ">↓</button>
+        <button type="button" class="link" data-item-edit="${l.id}" data-item-id="${item.id}">編集</button>
+        <button type="button" class="todo-delete" data-list-item-delete="${l.id}" data-item-id="${item.id}" aria-label="${esc(item.text)}を削除">×</button>
+      </div></li>`;
+  }
+  function listCards(){
+    const lists=data.lists||[];if(!lists.length)return "";
+    return `<section class="section" id="wiki-todo"><div class="section-head"><div class="mark">☷</div><div><p class="eyebrow">MY OS TODO</p><h2>Todoリスト</h2><p class="ai-intro">日付・時間・優先度はボタンで選べます。優先度が高い順・期限が近い順に並びます。</p></div></div>
+    <div class="grid">${lists.map(l=>{
+      const items=sortTodoItems(listItems(l));
+      const active=items.filter(x=>!x.done);
+      const doneItems=items.filter(x=>x.done);
+      const pct=items.length?Math.round(doneItems.length/items.length*100):0;
+      const d=quickDraft(l.id);
+      return `<article class="info list-card"><h3>${esc(l.title)}</h3>
+        <div class="progress"><i style="width:${pct}%"></i></div><span class="progress-label">${doneItems.length}/${items.length}項目完了（${pct}%）</span>
+        <ul class="todo-list">${active.map(item=>todoItemHTML(l,item)).join("")}</ul>
+        ${doneItems.length?(showDoneLists[l.id]
+          ? `<ul class="todo-list">${doneItems.map(item=>todoItemHTML(l,item)).join("")}</ul><button type="button" class="link" data-show-done="${l.id}">完了済みを隠す</button>`
+          : `<button type="button" class="link" data-show-done="${l.id}">完了済み${doneItems.length}件を表示</button>`):""}
+        <form class="quick-add-form" data-quick-add="${l.id}">
+          <div class="quick-add"><input data-quick-input="${l.id}" value="${esc(d.text)}" placeholder="＋ 項目を追加" aria-label="${esc(l.title)}に項目を追加"><button class="btn soft" type="submit" style="padding:11px 14px">追加</button></div>
+          <div class="chip-row"><span class="chip-label">📅 日付</span>${dateChips(d.date,"data-quick-date",l.id)}<input type="date" data-quick-date-input="${l.id}" value="${esc(d.date)}" aria-label="日付を選ぶ"></div>
+          <div class="chip-row"><span class="chip-label">◷ 時間</span>${[["","なし"],["09:00","9:00"],["12:00","12:00"],["20:00","20:00"]].map(([v,label])=>`<button type="button" class="chip ${d.time===v?"on":""}" data-quick-time="${l.id}" data-value="${v}">${label}</button>`).join("")}<input type="time" data-quick-time-input="${l.id}" value="${esc(d.time)}" aria-label="時間を選ぶ"></div>
+          <div class="chip-row"><span class="chip-label">優先度</span>${prioChips(d.priority,"data-quick-prio",l.id)}</div>
+        </form>
+        <div class="record-actions" style="margin-top:10px"><button class="icon" type="button" data-list-edit="${l.id}">✎ まとめて編集</button><button class="icon" type="button" data-list-delete="${l.id}">× リスト削除</button></div>
+      </article>`}).join("")}</div></section>`;
+  }
+  function categorySummary(events){const cats=[...new Set(events.map(e=>e.category).filter(c=>c&&c!=="自動整理"))];if(!cats.length)return "";const chip=(v,label)=>`<button type="button" class="chip ${timelineFilter===v?"on":""}" data-timeline-filter="${esc(v)}">${esc(label)}</button>`;return `<div class="category-list"><span class="privacy">カテゴリ：</span>${chip("","すべて")}${cats.map(c=>chip(c,c)).join("")}</div>`}
+  function backupReminderHTML(){const has=(data.events||[]).length||(data.sections||[]).length||(data.lists||[]).length;if(!has)return "";const last=data.lastBackupAt?new Date(data.lastBackupAt).getTime():0;const days=last?Math.floor((Date.now()-last)/86400000):null;if(days!==null&&days<30)return "";return `<section class="future" style="margin-bottom:38px"><div><h2>バックアップのおすすめ</h2><p>${days===null?"まだバックアップを保存していません。":`最後のバックアップから${days}日たっています。`}記録が消えないよう、ファイルに保存しておくと安心です。</p></div><button class="btn primary" type="button" data-action="export">↓ ファイルに保存する</button></section>`}
+  function todoSummaryHTML(){
+    const t=todayISO();const rows=[];
+    for(const l of data.lists||[])for(const item of listItems(l)){
+      if(!item.done&&item.due&&item.due.slice(0,10)<=t)rows.push({l,item});
+    }
+    if(!rows.length)return "";
+    rows.sort((a,b)=>a.item.due.localeCompare(b.item.due));
+    return `<section class="section"><div class="section-head"><div class="mark">◷</div><div><p class="eyebrow">TODAY</p><h2>今日まで・期限切れのTodo</h2></div></div><div class="card" style="padding:8px 20px"><ul class="todo-list">${rows.map(({l,item})=>`<li class="todo-item"><input type="checkbox" data-list-toggle="${l.id}" data-item-id="${item.id}" aria-label="${esc(item.text)}を完了にする"><div class="todo-item-body"><div class="todo-item-text">${esc(item.text)}${item.priority?`<span class="prio prio-${item.priority}">${PRIO_LABEL[item.priority]}</span>`:""}</div><span class="todo-due ${dueState(item)}">${esc(l.title)}・${esc(dueLabel(item.due))}${dueState(item)==="overdue"?"（期限切れ）":"（今日まで）"}</span></div></li>`).join("")}</ul></div></section>`;
+  }
+  function murmurHTML(){
+    const murmurs=[...(data.murmurs||[])].sort((a,b)=>b.at.localeCompare(a.at));
+    const editing=editingMurmur?murmurs.find(m=>m.id===editingMurmur):null;
+    return `<section class="section" id="wiki-murmurs"><div class="section-head"><div class="mark">✎</div><div><p class="eyebrow">DAILY NOTES</p><h2>日々の記録</h2><p class="ai-intro">日常のひとことを、そのまま残せます。あとから編集・削除もできます。${murmurStatsText()}</p></div></div>
+    <form class="card murmur-composer" id="murmur-form">
+      <textarea id="murmur-text" placeholder="今日あったこと、思ったことをひとこと">${editing?esc(murmurEditDraft):esc(murmurDraft)}</textarea>
+      <div class="murmur-foot"><span class="privacy">${editing?"編集中":"投稿すると日時が付きます"}</span><span>${editing?`<button class="btn ghost" type="button" data-action="cancel-murmur">キャンセル</button> `:""}<button class="btn primary" type="submit">${editing?"保存する":"記録する"}</button></span></div>
+    </form>
+    ${murmurs.length?murmurs.map(m=>`<article class="murmur"><time>${esc(fmtDateTime(m.at))}</time><p>${esc(m.text)}</p><div class="row-actions"><button type="button" class="link" data-murmur-edit="${m.id}">編集する　›</button><button type="button" class="link" data-murmur-reflect="${m.id}">プロフィールに反映　✦</button><button type="button" class="link" data-murmur-delete="${m.id}">削除する　×</button></div></article>`).join(""):`<div class="empty card"><strong>まだ日々の記録はありません</strong><p>上の欄にひとこと書いて「記録する」を押してみてください。</p></div>`}
+    </section>`;
+  }
+  function searchResultsHTML(){
+    const q=searchQuery.trim();if(!q)return "";
+    const hit=s=>String(s||"").includes(q);
+    const rows=[];
+    (data.sections||[]).forEach(s=>{if(hit(s.title)||hit(s.content))rows.push({type:"項目",label:s.title,text:displaySectionText(s.content).split("\n").find(l=>hit(l))||displaySectionText(s.content).split("\n")[0]||""})});
+    (data.events||[]).forEach(e=>{if(hit(e.title)||hit(e.summary)||hit(e.detail)||hit(e.category))rows.push({type:"年表",label:dateText(e.date,e.time),text:e.title+(e.summary?`　${e.summary}`:"")})});
+    (data.murmurs||[]).forEach(m=>{if(hit(m.text))rows.push({type:"日々の記録",label:fmtDateTime(m.at),text:m.text})});
+    (data.lists||[]).forEach(l=>listItems(l).forEach(item=>{if(hit(item.text))rows.push({type:"Todo",label:l.title,text:item.text+(item.done?"（完了）":"")})}));
+    return `<section class="section"><div class="section-head"><div class="mark">⌕</div><div><p class="eyebrow">SEARCH</p><h2>「${esc(q)}」の検索結果</h2></div></div>${rows.length?rows.slice(0,50).map(r=>`<article class="search-result"><span class="pill">${esc(r.type)}</span> <span class="privacy">${esc(r.label)}</span><p>${esc(r.text)}</p></article>`).join(""):`<div class="empty card"><strong>見つかりませんでした</strong><p>別の言葉で探してみてください。</p></div>`}</section>`;
+  }
+  function memoryLaneHTML(){
+    const now=new Date();
+    const md=`${String(now.getMonth()+1).padStart(2,"0")}-${String(now.getDate()).padStart(2,"0")}`;
+    const pastEvents=(data.events||[]).filter(e=>e.date.slice(5)===md&&Number(e.date.slice(0,4))<now.getFullYear());
+    const pastMurmurs=(data.murmurs||[]).filter(m=>{const d=new Date(m.at);return d.getFullYear()<now.getFullYear()&&`${String(d.getMonth()+1).padStart(2,"0")}-${String(d.getDate()).padStart(2,"0")}`===md});
+    let items=[...pastEvents.map(e=>({label:dateText(e.date),text:e.title})),...pastMurmurs.map(m=>({label:fmtDateTime(m.at),text:m.text}))];
+    let title="あの日の記録";
+    if(!items.length){
+      const old=(data.murmurs||[]).filter(m=>Date.now()-new Date(m.at).getTime()>7*86400000);
+      if(!old.length)return "";
+      const seed=now.getFullYear()*372+(now.getMonth()+1)*31+now.getDate();
+      const pick=old[seed%old.length];
+      items=[{label:fmtDateTime(pick.at),text:pick.text}];title="思い出のひとこと";
+    }
+    return `<section class="future" style="margin-bottom:38px"><div><h2>${title}</h2>${items.slice(0,3).map(i=>`<p>${esc(i.label)}　${esc(i.text)}</p>`).join("")}</div></section>`;
+  }
+  function murmurStreak(){
+    const key=dt=>`${dt.getFullYear()}-${String(dt.getMonth()+1).padStart(2,"0")}-${String(dt.getDate()).padStart(2,"0")}`;
+    const days=new Set((data.murmurs||[]).map(m=>key(new Date(m.at))));
+    let streak=0;const d=new Date();
+    if(!days.has(key(d)))d.setDate(d.getDate()-1);
+    while(days.has(key(d))){streak++;d.setDate(d.getDate()-1)}
+    const now=new Date();
+    const monthCount=[...days].filter(k=>k.startsWith(`${now.getFullYear()}-${String(now.getMonth()+1).padStart(2,"0")}`)).length;
+    return {streak,monthCount};
+  }
+  function murmurStatsText(){const {streak,monthCount}=murmurStreak();if(!monthCount)return "";return `今月${monthCount}日記録${streak>=2?`・${streak}日連続`:""}。`}
+  function homeHTML(sections,events){
+    const searchBox=`<div class="search-box"><input id="search-input" value="${esc(searchQuery)}" placeholder="⌕ 記録を検索（年表・日々の記録・Todo・項目）" aria-label="記録を検索">${searchQuery?`<button class="btn ghost" type="button" data-action="search-clear">検索をやめる</button>`:""}</div>`;
+    if(searchQuery.trim())return `<div class="home">${backupReminderHTML()}${searchBox}${searchResultsHTML()}</div>`;
+    const wiki=wikiArticle(sections,events);
+    const welcome=wiki?"":`<section class="card welcome"><h2>自分だけのWikipediaを作りましょう</h2><p>「記録」タブの「こんな自分だよ」に、過去の出来事や趣味を書いてみてください。人物像・趣味・特技・仕事・最近の活動に自動で分類され、年表も作られます。日々のひとことも残せます。</p><button type="button" class="btn primary" data-action="nav-write">✎ 記録を始める</button></section>`;
+    return `<div class="home">${backupReminderHTML()}${searchBox}${welcome}${wiki}${memoryLaneHTML()}${todoSummaryHTML()}${recentMurmursHTML()}</div>`;
+  }
+  function listManagerHTML(){const lists=data.lists||[];const f=listForm;const cards=lists.map(l=>{const items=listItems(l);const done=items.filter(x=>x.done).length;return '<article class="record"><div><h3>'+esc(l.title)+'</h3><p>'+done+'/'+items.length+'項目完了</p></div><div class="record-actions"><button class="icon" type="button" data-list-edit="'+l.id+'">✎ 編集</button><button class="icon" type="button" data-list-delete="'+l.id+'">×</button></div></article>'}).join("");const cancel=editingList?'<button class="btn ghost" type="button" data-action="cancel-list">キャンセル</button>':'';return `<section class="card form-card"><div class="section-head"><div class="mark">☷</div><div><p class="eyebrow">MY OS TODO</p><h2>${editingList?"Todoリストを編集":"Todoリスト"}</h2></div></div><p class="ai-intro">読みたい本、観たい映画、買うもの、やりたいことを1行に1項目で入力してください。<br>「2027-01-10まで」「12月20日 18:00」など期限や日時を書けば表示・並び替えに使います。文末に「!高」「!中」「!低」と書くと優先度になります。日時を書かなければ、年表とは別のメモ一覧として使えます。</p><form class="form" id="list-form"><label>リスト名<input required id="list-title" value="${esc(f.title)}" placeholder="例：読みたい本、観たい映画、買うもの"></label><label>項目<textarea required id="list-items" placeholder="1行に1項目
+例：小説を読む
+映画を見る
+12月20日までに本を買う">${esc(f.items)}</textarea></label><div style="display:flex;align-items:center;gap:8px;flex-wrap:wrap"><button class="btn primary" type="submit">${editingList?"保存する":"＋ Todoリストを追加"}</button><button class="date-btn" type="button" data-action="list-date">📅 日付</button><button class="date-btn" type="button" data-action="list-time">◷ 時間</button>${cancel}</div></form><div class="records">${cards||'<div class="empty">まだTodoリストはありません。</div>'}</div></section>`}
+  function pageHead(title,sub){return `<div class="page-head"><h1>${title}</h1>${sub?`<p>${sub}</p>`:""}</div>`}
+  function notesCardHTML(){return `<section class="card ai"><div class="section-head"><div class="mark">✦</div><div><p class="eyebrow">LOCAL REFLECTION</p><h2>こんな自分だよ</h2></div></div><p class="ai-intro">書いた内容は、人物像・趣味・特技・仕事・最近の活動などに自動で分類します。過去の出来事は校正して年表へ。打ち間違いや言葉遣いも自動で校正します。日付・時刻ボタンは振り返り用で、年表には入りません。</p><textarea id="notes" class="note" placeholder="例：1976年に生まれました。最近は毎日ゲームをしている。\n\n過去の出来事に年を書くと、年表に自動で追加されます。">${esc(data.draft)}</textarea><div style="display:flex;gap:8px;flex-wrap:wrap;margin-top:10px"><button class="date-btn" type="button" data-action="note-date">📅 日付を入れる</button><button class="date-btn" type="button" data-action="note-time">◷ 時刻を入れる</button></div><div class="ai-foot"><span class="privacy">${icon("shield")} 入力はこの端末から出ません</span><button class="btn ghost" type="button" data-action="clear-notes">入力欄を空にする</button><button class="btn primary" data-action="reflect">✦ My OSに反映する</button></div><p class="privacy">外部AIなしで動くローカル整理です。あとからAIサービスを追加することもできます。</p></section>`}
+  function eventEditorHTML(){const f=form;return editing?`<section class="card form-card"><div class="section-head"><div class="mark">◷</div><div><p class="eyebrow">TIMELINE EDITOR</p><h2>記録を編集</h2></div></div><form class="form" id="event-form"><div class="row"><label>年・日付<div class="field-actions"><input required id="date" value="${esc(f.date)}" placeholder="2026、2026-12-14、昭和60年"><button class="date-btn" type="button" data-action="today">📅 日付</button></div></label><label>時刻<div class="field-actions"><input id="time" type="time" value="${esc(f.time||"")}" step="60"><button class="date-btn" type="button" data-action="now">◷ 時刻</button></div></label></div><label>タイトル<input required id="title" value="${esc(f.title)}" placeholder="出来事のタイトル"></label><div class="row"><label>カテゴリ<input id="category" value="${esc(f.category)}" placeholder="例：趣味、学び、暮らし"></label><label>要約<input id="summary" value="${esc(f.summary)}" placeholder="短い説明"></label></div><label>詳細メモ<textarea id="detail" placeholder="あとから読み返したいこと">${esc(f.detail)}</textarea><div><button class="btn primary" type="submit">保存する</button><button class="btn ghost" type="button" data-action="cancel">キャンセル</button></div></form></section>`:""}
+  function recentMurmursHTML(){
+    const murmurs=[...(data.murmurs||[])].sort((a,b)=>b.at.localeCompare(a.at)).slice(0,3);
+    if(!murmurs.length)return "";
+    return `<section class="section"><div class="section-head"><div class="mark">✎</div><div><p class="eyebrow">DAILY NOTES</p><h2>最近のひとこと</h2></div></div>${murmurs.map(m=>`<article class="murmur"><time>${esc(fmtDateTime(m.at))}</time><p>${esc(m.text)}</p></article>`).join("")}<button type="button" class="btn soft" data-action="nav-write">日々の記録を書く・すべて見る</button></section>`;
+  }
+  function writeHTML(){return `<div class="write-page">${pageHead("記録する","日々のひとことと、自分のことを書き足す場所です。")}${murmurHTML()}${notesCardHTML()}</div>`}
+  function todoPageHTML(){return `<div class="todo-page">${pageHead("Todo","やることをボタンで簡単に管理できます。")}${todoSummaryHTML()}${listCards()}${listManagerHTML()}</div>`}
+  function timelinePageHTML(events){
+    const shown=timelineFilter?events.filter(e=>e.category===timelineFilter):events;
+    const years=[...new Set(shown.map(e=>e.date.slice(0,4)))].sort().reverse();
+    return `<div class="timeline-page">${pageHead("年表","「記録」タブの「こんな自分だよ」から自動で作られます。間違いは編集・削除できます。")}${eventEditorHTML()}<section class="section" id="wiki-timeline"><div class="timeline-head"><div><p class="eyebrow">LIFE TIMELINE</p><h2>これまでの記録</h2></div><span class="badge">${shown.length}件</span></div>${categorySummary(events)}${years.length>1?`<div class="year-chips">${years.map(y=>`<a class="chip" href="#year-${y}">${y}年</a>`).join("")}</div>`:""}${events.length?timelineHTML(shown):`<div class="empty card"><strong>まだ年表はありません</strong><p>「記録」タブの「こんな自分だよ」に過去の出来事を書くと、自動で作られます。</p><button type="button" class="btn primary" data-action="nav-write">✎ 記録する</button></div>`}</section></div>`;
+  }
+  function parsePriority(text){const m=String(text).match(/[!！](高|中|低)\s*$/);if(!m)return {text:String(text).trim(),priority:""};return {text:String(text).slice(0,m.index).trim(),priority:{高:"high",中:"mid",低:"low"}[m[1]]}}
+  function focusQuickInput(listId){requestAnimationFrame(()=>{const el=document.querySelector?.(`[data-quick-input="${listId}"]`);if(el){el.focus();el.setSelectionRange?.(el.value.length,el.value.length)}})}
+  function quickAddItem(listId,inputValue){const list=(data.lists||[]).find(x=>x.id===listId);if(!list)return;const d=quickDraft(listId);const raw=(inputValue??d.text).trim();const p=parsePriority(raw);if(!p.text)return;const due=d.date?(d.time?`${d.date} ${d.time}`:d.date):parseListDue(p.text);const items=listItems(list);items.push({id:uid(),text:proofreadText(p.text),done:false,due,priority:d.priority||p.priority,repeat:""});list.items=items;quickDrafts[listId]={text:"",date:"",time:"",priority:""};save();render();focusQuickInput(listId)}
+  function startItemEdit(listId,itemId){const list=(data.lists||[]).find(x=>x.id===listId);if(!list)return;const item=listItems(list).find(x=>x.id===itemId);if(!item)return;editingItem={listId,itemId};itemForm={text:item.text,dueDate:(item.due||"").slice(0,10),dueTime:(item.due||"").slice(11,16),priority:item.priority||"",repeat:item.repeat||""};render()}
+  function submitItemEdit(e){e.preventDefault();if(!editingItem)return;const list=(data.lists||[]).find(x=>x.id===editingItem.listId);if(!list)return;const items=listItems(list);const item=items.find(x=>x.id===editingItem.itemId);if(!item)return;const text=document.getElementById("item-text").value.trim();if(!text){alert("項目を入力してください。");return}const dd=document.getElementById("item-due-date").value;const dt=document.getElementById("item-due-time").value;item.text=proofreadText(text);item.due=dd?(dt?`${dd} ${dt}`:dd):"";item.priority=itemForm.priority;item.repeat=itemForm.repeat;list.items=items;save();editingItem=null;render()}
+  function moveItem(listId,itemId,dir){const list=(data.lists||[]).find(x=>x.id===listId);if(!list)return;const items=listItems(list);const i=items.findIndex(x=>x.id===itemId);const j=i+dir;if(i<0||j<0||j>=items.length)return;[items[i],items[j]]=[items[j],items[i]];list.items=items;save();render()}
+  function submitMurmur(e){e.preventDefault();const text=proofreadText(document.getElementById("murmur-text").value);if(!text){alert("ひとことを入力してください。");return}if(editingMurmur){const m=(data.murmurs||[]).find(x=>x.id===editingMurmur);if(m)m.text=text;editingMurmur=null;murmurEditDraft=""}else{data.murmurs=[...(data.murmurs||[]),{id:uid(),at:new Date().toISOString(),text}];murmurDraft=""}save();render()}
+  function startMurmurEdit(id){const m=(data.murmurs||[]).find(x=>x.id===id);editingMurmur=id;murmurEditDraft=m?m.text:"";render();requestAnimationFrame(()=>{document.getElementById("murmur-form")?.scrollIntoView({behavior:"smooth",block:"start"});document.getElementById("murmur-text")?.focus()})}
+  function removeMurmur(id){if(!confirm("この記録を削除しますか？"))return;data.murmurs=(data.murmurs||[]).filter(x=>x.id!==id);if(editingMurmur===id){editingMurmur=null;murmurEditDraft=""}save();render()}
+  function reflectMurmur(id){const m=(data.murmurs||[]).find(x=>x.id===id);if(!m)return;const r=applyReflection(m.text);save();alert(`プロフィールに反映しました。項目${r.sections}個、年表${r.added}件です。`);render()}
+  function submitProfile(e){e.preventDefault();data.profileName=document.getElementById("profile-name").value.trim();data.lead=document.getElementById("profile-lead").value.trim();save();alert("保存しました。");render()}
+  function startSectionEdit(i){const s=(data.sections||[])[i];if(!s)return;editingSection=i;sectionForm={title:s.title,content:s.content};view="settings";render();requestAnimationFrame(()=>{document.getElementById("section-manager")?.scrollIntoView({behavior:"smooth",block:"start"});document.getElementById("section-title")?.focus()})}
+  function removeSection(i){const s=(data.sections||[])[i];if(!s)return;if(!confirm(`項目「${s.title}」を削除しますか？`))return;data.sections=data.sections.filter((_,x)=>x!==i);if(editingSection===i){editingSection=null;sectionForm={title:"",content:""}}save();render()}
+  function submitSection(e){e.preventDefault();const title=document.getElementById("section-title").value.trim();const content=document.getElementById("section-content").value.trim();if(!title||!content){alert("項目名と内容を入力してください。");return}const sections=[...(data.sections||[])];const dup=sections.findIndex((s,i)=>s.title===title&&i!==editingSection);if(editingSection!==null&&sections[editingSection]){sections[editingSection]={title,content}}else if(dup>=0){sections[dup]={title,content:[sections[dup].content,content].join("\n")}}else{sections.push({title,content})}data.sections=sections;save();editingSection=null;sectionForm={title:"",content:""};alert("保存しました。");render()}
+  function bind(){const backupFile=document.getElementById("backup-file");if(backupFile)backupFile.onchange=()=>{const file=backupFile.files[0];if(!file)return;const reader=new FileReader();reader.onload=()=>{try{const x=JSON.parse(reader.result);if(!Array.isArray(x.events)||!Array.isArray(x.sections))throw Error();x.events=x.events.filter(e=>e&&typeof e.date==="string"&&typeof e.title==="string");x.sections=x.sections.filter(s=>s&&typeof s.title==="string"&&typeof s.content==="string");if(!confirm(`バックアップ（年表${x.events.length}件）を読み込みます。今の記録は置き換わります。よろしいですか？\n※読み込む前に、今の記録を自動でファイルに保存します。`))return;exportData();data={...initial,...x,lists:migrateLists(x.lists||[]),lastBackupAt:data.lastBackupAt||""};data.sections=migrateSections(data.sections);save();render();alert("バックアップを読み込みました。")}catch{alert("My OSのバックアップとして読み込めませんでした。")}};reader.readAsText(file)};document.querySelectorAll("[data-action]").forEach(b=>b.addEventListener("click",e=>{e.preventDefault();action(b.dataset.action)}));const root=document.getElementById("app");if(root){
+    root.onclick=e=>{
+      const toggle=e.target.closest("[data-list-toggle]");if(toggle){toggleListItem(toggle.dataset.listToggle,toggle.dataset.itemId);return}
+      const itemDelete=e.target.closest("[data-list-item-delete]");if(itemDelete){removeListItem(itemDelete.dataset.listItemDelete,itemDelete.dataset.itemId);return}
+      const itemEdit=e.target.closest("[data-item-edit]");if(itemEdit){startItemEdit(itemEdit.dataset.itemEdit,itemEdit.dataset.itemId);return}
+      const itemUp=e.target.closest("[data-item-up]");if(itemUp){moveItem(itemUp.dataset.itemUp,itemUp.dataset.itemId,-1);return}
+      const itemDown=e.target.closest("[data-item-down]");if(itemDown){moveItem(itemDown.dataset.itemDown,itemDown.dataset.itemId,1);return}
+      const quickDate=e.target.closest("[data-quick-date]");if(quickDate){const d=quickDraft(quickDate.dataset.quickDate);d.date=quickDate.dataset.value===""?"":presetDate(Number(quickDate.dataset.value));render();focusQuickInput(quickDate.dataset.quickDate);return}
+      const quickTime=e.target.closest("[data-quick-time]");if(quickTime){quickDraft(quickTime.dataset.quickTime).time=quickTime.dataset.value;render();focusQuickInput(quickTime.dataset.quickTime);return}
+      const quickPrio=e.target.closest("[data-quick-prio]");if(quickPrio){quickDraft(quickPrio.dataset.quickPrio).priority=quickPrio.dataset.value;render();focusQuickInput(quickPrio.dataset.quickPrio);return}
+      const itemDatePreset=e.target.closest("[data-item-date-preset]");if(itemDatePreset){itemForm.dueDate=itemDatePreset.dataset.value===""?"":presetDate(Number(itemDatePreset.dataset.value));render();return}
+      const itemPrio=e.target.closest("[data-item-prio]");if(itemPrio){itemForm.priority=itemPrio.dataset.value;render();return}
+      const itemRepeat=e.target.closest("[data-item-repeat]");if(itemRepeat){itemForm.repeat=itemRepeat.dataset.value;render();return}
+      const showDone=e.target.closest("[data-show-done]");if(showDone){showDoneLists[showDone.dataset.showDone]=!showDoneLists[showDone.dataset.showDone];render();return}
+      const timelineFilterBtn=e.target.closest("[data-timeline-filter]");if(timelineFilterBtn){timelineFilter=timelineFilterBtn.dataset.timelineFilter;render();return}
+      const themeSet=e.target.closest("[data-theme-set]");if(themeSet){data.theme=themeSet.dataset.themeSet;save();render();return}
+      const murmurEdit=e.target.closest("[data-murmur-edit]");if(murmurEdit){startMurmurEdit(murmurEdit.dataset.murmurEdit);return}
+      const murmurDelete=e.target.closest("[data-murmur-delete]");if(murmurDelete){removeMurmur(murmurDelete.dataset.murmurDelete);return}
+      const murmurReflect=e.target.closest("[data-murmur-reflect]");if(murmurReflect){reflectMurmur(murmurReflect.dataset.murmurReflect);return}
+      const sectionEdit=e.target.closest("[data-section-edit]");if(sectionEdit){startSectionEdit(Number(sectionEdit.dataset.sectionEdit));return}
+      const sectionDelete=e.target.closest("[data-section-delete]");if(sectionDelete){removeSection(Number(sectionDelete.dataset.sectionDelete));return}
+      const editButton=e.target.closest("[data-edit]");if(editButton){e.preventDefault();e.stopPropagation();edit(editButton.dataset.edit);return}
+      const deleteButton=e.target.closest("[data-delete]");if(deleteButton){e.preventDefault();e.stopPropagation();remove(deleteButton.dataset.delete);return}
+    };
+    root.onchange=e=>{
+      const qd=e.target.closest?.("[data-quick-date-input]");if(qd){quickDraft(qd.dataset.quickDateInput).date=qd.value;render();return}
+      const qt=e.target.closest?.("[data-quick-time-input]");if(qt){quickDraft(qt.dataset.quickTimeInput).time=qt.value;render();return}
+    };
+    root.oninput=e=>{
+      const t=e.target;
+      if(t.dataset?.quickInput){quickDraft(t.dataset.quickInput).text=t.value;return}
+      if(t.id==="murmur-text"){if(editingMurmur)murmurEditDraft=t.value;else murmurDraft=t.value;return}
+      if(t.id==="search-input"){searchQuery=t.value;render();requestAnimationFrame(()=>{const el=document.getElementById("search-input");if(el){el.focus();el.setSelectionRange?.(el.value.length,el.value.length)}});return}
+      if(t.id==="item-text"){itemForm.text=t.value;return}
+      if(t.id==="notes"){data.draft=t.value;holdEmptyDraft=!t.value;save();return}
+      if(t.id==="section-title"){sectionForm.title=t.value;return}
+      if(t.id==="section-content"){sectionForm.content=t.value;return}
+      if(t.id==="list-title"){listForm.title=t.value;return}
+      if(t.id==="list-items"){listForm.items=t.value;return}
+      if(t.id==="profile-name"){data.profileName=t.value;save();return}
+      if(t.id==="profile-lead"){data.lead=t.value;save();return}
+    };
+  }
+  document.querySelectorAll("[data-list-edit]").forEach(b=>b.addEventListener("click",()=>editList(b.dataset.listEdit)));document.querySelectorAll("[data-list-delete]").forEach(b=>b.addEventListener("click",()=>removeList(b.dataset.listDelete)));const formEl=document.getElementById("event-form");if(formEl)formEl.addEventListener("submit",submit);const listEl=document.getElementById("list-form");if(listEl)listEl.addEventListener("submit",submitList);
+  const murmurEl=document.getElementById("murmur-form");if(murmurEl)murmurEl.addEventListener("submit",submitMurmur);
+  const profileEl=document.getElementById("profile-form");if(profileEl)profileEl.addEventListener("submit",submitProfile);
+  const sectionEl=document.getElementById("section-form");if(sectionEl)sectionEl.addEventListener("submit",submitSection);
+  const itemEl=document.getElementById("item-edit-form");if(itemEl)itemEl.addEventListener("submit",submitItemEdit);
+  document.querySelectorAll("[data-quick-add]").forEach(f=>f.addEventListener("submit",e=>{e.preventDefault();quickAddItem(f.dataset.quickAdd,f.querySelector("input").value)}));
+  }
   function insertNote(value){const el=document.getElementById("notes");if(!el)return;const start=el.selectionStart??el.value.length;const end=el.selectionEnd??start;data.draft=el.value.slice(0,start)+value+el.value.slice(end);save();}
   function insertListValue(value){const el=document.getElementById("list-items");if(!el)return;const start=el.selectionStart??el.value.length;const end=el.selectionEnd??start;const before=el.value.slice(0,start);const prefix=before&&!/[\s\n]$/.test(before)?" ":"";el.value=before+prefix+value+el.value.slice(end);listForm.items=el.value;el.focus();const cursor=start+prefix.length+value.length;el.setSelectionRange(cursor,cursor);}
-  function action(a){if(a==="home")view="home";if(a==="manage"){view="manage";holdEmptyDraft=false}if(a==="settings")view="settings";if(a==="toggle"){view=view==="manage"?"home":"manage";if(view==="manage")holdEmptyDraft=false}if(a==="enter")view="home";if(a==="today")form.date=todayISO();if(a==="now")form.time=clockText();if(a==="note-date")insertNote(todayISO()+" ");if(a==="note-time")insertNote(clockText()+" ");if(a==="list-date")insertListValue(todayISO()+"まで");if(a==="list-time")insertListValue(clockText());if(a==="clear-notes"){data.draft="";holdEmptyDraft=true;save()}if(a==="cancel"){editing=null;form={date:todayISO(),time:"",title:"",category:"",summary:"",detail:""}}if(a==="cancel-list"){editingList=null;listForm={title:"",items:""}}if(a==="reflect"){holdEmptyDraft=true;reflect()}if(a==="export")exportData();if(a==="import")importData();if(a==="clear")clearData();if(a==="recorrect")recorrectAllEvents();render();}
-  function reflect(){const el=document.getElementById("notes");if(!el)return;data.notes=el.value.trim();data.draft="";if(!data.notes){alert("まず自由記述を入力してください。");return}const text=data.notes;const sections=[];const rules=[{re:/ゲーム|本|小説|映画|音楽|漫画|読書|遊ぶ|趣味/,title:"趣味・好きなもの"},{re:/仕事|しごと|働|職場|会社|業務|職業|活動|やめ|退職/,title:"仕事・活動"},{re:/配信|ライブ|動画配信|配信者/,title:"配信・活動"},{re:/男女|男性|女性|恋愛|気になる人|好きな人|友達|知人|人間関係/,title:"人間関係"},{re:/白髪|黒髪|髪|見た目|外見|体型|容姿/,title:"外見・変化"},{re:/毎日|生活|暮らし|習慣|寝|食事|食べ|食生活|住む/,title:"日々のこと"},{re:/好き|大切|考え|価値|苦手|性格|思う/,title:"考え方・大切にしていること"},{re:/学ぶ|勉強|学校|資格|練習|知識/,title:"学び"},{re:/目標|したい|なりたい|挑戦|予定|夢/,title:"これから"}];const lines=text.split(/\n+/).map(x=>x.trim()).filter(Boolean);for(const rule of rules){const hits=lines.filter(x=>rule.re.test(x));if(hits.length)sections.push({title:rule.title,content:hits.join("\n")})}if(!sections.length)sections.push({title:"最近のメモ",content:text});data.sections=mergeSections(data.sections,sections);const dateRe=/(\d{4})(?:年(\d{1,2})月(\d{1,2})日|[-\/]?(\d{1,2})[-\/]?(\d{1,2}))?/g;const eraRe=/(明治|大正|昭和|平成|令和)(元|\d+)年/g;const relativeRe=/(\d+)\s*年前|去年|一昨年/g;const eraBase={明治:1867,大正:1911,昭和:1925,平成:1988,令和:2018};const candidates=[];for(const match of text.matchAll(dateRe)){const y=match[1],m=match[2]||match[4],d=match[3]||match[5];candidates.push({raw:match[0],index:match.index,date:m&&d?`${y}-${String(m).padStart(2,"0")}-${String(d).padStart(2,"0")}`:y})}for(const match of text.matchAll(eraRe)){const n=match[2]==="元"?1:Number(match[2]);candidates.push({raw:match[0],index:match.index,date:String(eraBase[match[1]]+n)})}for(const match of text.matchAll(relativeRe)){const years=match[1]?Number(match[1]):match[0]==="一昨年"?2:1;candidates.push({raw:match[0],index:match.index,date:String(new Date().getFullYear()-years)})}const polishText=text=>text.replace(/\s+/g," ").replace(/^[\s、:：]+|[。！？]+$/g,"").trim();const normalizeRecordText=value=>polishRecordText(value);const normalizeRecordSummary=value=>normalizeRecordText(value).replace(/((?:明治|大正|昭和|平成|令和)(?:元|\d+)年|\d{4}年)\s+/,"$1に");const ordered=candidates.sort((a,b)=>a.index-b.index);const added=[];
+  function action(a){const go=v=>{view=v;requestAnimationFrame(()=>window.scrollTo(0,0))};if(a==="home"||a==="nav-home")go("home");if(a==="manage"||a==="nav-write")go("write");if(a==="nav-todo")go("todo");if(a==="nav-timeline")go("timeline");if(a==="settings"||a==="nav-settings")go("settings");if(a==="toggle")go(view==="write"?"home":"write");if(a==="enter")view="home";if(a==="today")form.date=todayISO();if(a==="now")form.time=clockText();if(a==="note-date")insertNote(jpDateText()+" ");if(a==="note-time")insertNote(clockText()+" ");if(a==="list-date")insertListValue(todayISO()+"まで");if(a==="list-time")insertListValue(clockText());if(a==="clear-notes"){data.draft="";holdEmptyDraft=true;save()}if(a==="cancel"){editing=null;form={date:todayISO(),time:"",title:"",category:"",summary:"",detail:""}}if(a==="cancel-list"){editingList=null;listForm={title:"",items:""}}if(a==="reflect"){holdEmptyDraft=true;reflect()}if(a==="export")exportData();if(a==="import")importData();if(a==="export-copy")copyBackup();if(a==="import-paste")importPaste();if(a==="clear")clearData();if(a==="recorrect")recorrectAllEvents();if(a==="cancel-section"){editingSection=null;sectionForm={title:"",content:""}}if(a==="cancel-murmur")editingMurmur=null;if(a==="cancel-item")editingItem=null;if(a==="theme"){data.theme=document.documentElement.dataset.theme==="dark"?"light":"dark";save()}if(a==="font-large"){data.fontLarge=true;save()}if(a==="font-normal"){data.fontLarge=false;save()}if(a==="print")setTimeout(()=>window.print(),50);if(a==="search-clear")searchQuery="";if(a==="murmur-jump"){view="write";searchQuery="";requestAnimationFrame(()=>{document.getElementById("wiki-murmurs")?.scrollIntoView({behavior:"smooth",block:"start"});document.getElementById("murmur-text")?.focus()})}render();}
+  function applyReflection(text){
+    const sections=[];const rules=[
+    {re:/目標|したい|なりたい|挑戦|夢|将来|これから|(?:し|り|き|ぎ|び|に|ち)たい|読みたい|見たい|会いたい/,title:"これから"},
+    {re:/得意|特技|資格|免許|スキル|上手|うまい|勉強|学ぶ|練習|タイピング|プログラミング|器用/,title:"特技・学び"},
+    {re:/ゲーム|小説|映画|音楽|漫画|読書|趣味|釣り|旅行|散歩|カラオケ|アニメ|ドラマ|サッカー|野球|筋トレ|ジム|本を|本が|本は/,title:"趣味"},
+    {re:/最近|今は|現在|通って|続け|始めた|配信|ライブ|動画|毎日|習慣|ヘルパー|訪看|通院|作業所/,title:"最近の活動"},
+    {re:/仕事|しごと|働|職場|会社|業務|職業|退職|就職|入社|転職|バイト|アルバイト|派遣|工場|事務|営業|介護|配送|清掃|経歴/,title:"仕事・経歴"},
+    {re:/友達|友人|家族|お母さん|お父さん|母親|父親|兄弟|姉妹|彼女|彼氏|恋愛|好きな人|人間関係/,title:"人間関係"},
+    {re:/性格|苦手|人見知り|明るい|静か|穏やか|マイペース|こだわり|大切|考え|価値|座右の銘|見た目|髪|白髪|黒髪|体型|容姿|身長|体重|好き|嫌い/,title:"人物像"}
+  ];
+    const nameMatch=text.match(/名前は\s*([^\s、。！？]+?)(?:です|だよ|だ)?(?:[、。！？\s]|$)/);
+    if(nameMatch&&!data.profileName&&!/^(まだ|未定|ない|秘密)/.test(nameMatch[1]))data.profileName=nameMatch[1];
+    const lines=text.split(/[\n。！？]+/).map(x=>x.trim().replace(/^\d{4}[-/]\d{1,2}[-/]\d{1,2}\s*/,"").replace(/^\d{4}年\d{1,2}月\d{1,2}日\s*/,"").replace(/^\d{1,2}:\d{2}\s*/,"").trim()).filter(Boolean);const buckets=new Map();for(const line of lines){const rule=rules.find(r=>r.re.test(line));const title=rule?rule.title:"その他";if(!buckets.has(title))buckets.set(title,[]);buckets.get(title).push(line)}for(const [title,hits] of buckets)sections.push({title,content:hits.join("\n")});
+    if(!sections.length)sections.push({title:"その他",content:text});
+    data.sections=mergeSections(data.sections,sections);
+    const dateRe=/(\d{4})(?:年(\d{1,2})月(\d{1,2})日|[-\/]?(\d{1,2})[-\/]?(\d{1,2}))?/g;const eraRe=/(明治|大正|昭和|平成|令和)(元|\d+)年/g;const relativeRe=/(\d+)\s*年前|(\d+)\s*年後|一昨年|去年|今年|再来年|来年/g;const eraBase={明治:1867,大正:1911,昭和:1925,平成:1988,令和:2018};const candidates=[];
+    for(const match of text.matchAll(dateRe)){const y=match[1],m=match[2]||match[4],d=match[3]||match[5];candidates.push({raw:match[0],index:match.index,date:m&&d?`${y}-${String(m).padStart(2,"0")}-${String(d).padStart(2,"0")}`:y})}
+    for(const match of text.matchAll(eraRe)){const n=match[2]==="元"?1:Number(match[2]);candidates.push({raw:match[0],index:match.index,date:String(eraBase[match[1]]+n)})}
+    for(const match of text.matchAll(relativeRe)){const nowY=new Date().getFullYear();const offset=match[1]?-Number(match[1]):match[2]?Number(match[2]):({"一昨年":-2,"去年":-1,"今年":0,"来年":1,"再来年":2}[match[0]]??0);candidates.push({raw:match[0],index:match.index,date:String(nowY+offset)})}
+    const normalizeRecordText=value=>polishRecordText(value);
+    const normalizeRecordSummary=value=>normalizeRecordText(value).replace(/((?:明治|大正|昭和|平成|令和)(?:元|\d+)年|\d{4}年)\s+/,"$1に");
+    const ordered=candidates.sort((a,b)=>a.index-b.index);const added=[];
     for(let i=0;i<ordered.length;i++){
-      const match=ordered[i];const next=ordered[i+1];const end=next?next.index:text.length;const raw=text.slice(match.index,end).trim();
-      const cleaned=normalizeRecordText(raw.replace(match.raw,""));if(!cleaned||!isLifeEventText(cleaned))continue;const title=eventTitle(cleaned);const summary=normalizeRecordSummary(raw).slice(0,180);
+      const match=ordered[i];if(match.date===todayISO())continue;const next=ordered[i+1];const end=next?next.index:text.length;const raw=text.slice(match.index,end).trim();
+      const cleaned=normalizeRecordText(raw.replace(match.raw,""));if(!cleaned||!isLifeEventText(cleaned)||/(したい|する予定|の予定|つもり|希望|なりたい|できたら)/.test(cleaned))continue;const title=eventTitle(cleaned);const summary=normalizeRecordSummary(raw).slice(0,180);
       if(!data.events.some(e=>e.date===match.date&&e.title===title))added.push({id:uid(),date:match.date,title,category:"自動整理",summary,detail:"自由記述からMy OSが整理しました"});
-    }data.events=[...data.events,...added];save();alert(`My OSに反映しました。項目${sections.length}個、年表${added.length}件です。`);}
-  function submitList(e){e.preventDefault();const title=document.getElementById("list-title").value.trim();const lines=document.getElementById("list-items").value.split(/\n+/).map(x=>x.replace(/^[-・*・]\s*/,"").trim()).filter(Boolean);if(!title||!lines.length){alert("リスト名と項目を入力してください。");return}const old=editingList?(data.lists||[]).find(x=>x.id===editingList):null;const oldItems=old?listItems(old):[];const items=lines.map((text,index)=>{const same=oldItems.find(x=>x.text===text)||oldItems[index];return {id:same?.id||uid(),text,done:same?.done||false,due:same&&same.text===text?same.due:parseListDue(text)}});const item={id:editingList||uid(),title,items};if(editingList)data.lists=(data.lists||[]).map(x=>x.id===editingList?item:x);else data.lists=[...(data.lists||[]),item];save();editingList=null;listForm={title:"",items:""};alert("Todoリストを保存しました。");render()}
-  function toggleListItem(listId,itemId){const list=(data.lists||[]).find(x=>x.id===listId);if(!list)return;const items=listItems(list);const item=items.find(x=>x.id===itemId);if(!item)return;item.done=!item.done;list.items=items;save();render()}
+    }
+    data.events=[...data.events,...added];
+    return {sections:sections.length,added:added.length};
+  }
+  function reflect(){const el=document.getElementById("notes");if(!el)return;data.notes=el.value.trim();data.draft="";if(!data.notes){alert("まず自由記述を入力してください。");return}const r=applyReflection(data.notes);save();alert(`My OSに反映しました。項目${r.sections}個、年表${r.added}件です。`);}
+  function submitList(e){e.preventDefault();const title=document.getElementById("list-title").value.trim();const lines=document.getElementById("list-items").value.split(/\n+/).map(x=>x.replace(/^[-・*・]\s*/,"").trim()).filter(Boolean);if(!title||!lines.length){alert("リスト名と項目を入力してください。");return}const old=editingList?(data.lists||[]).find(x=>x.id===editingList):null;const oldItems=old?listItems(old):[];const items=lines.map((raw,index)=>{const p=parsePriority(raw);const same=oldItems.find(x=>x.text===p.text)||oldItems[index];return {id:same?.id||uid(),text:p.text,done:same?.done||false,due:parseListDue(p.text),priority:p.priority||same?.priority||"",repeat:same?.repeat||""}});const item={id:editingList||uid(),title,items};if(editingList)data.lists=(data.lists||[]).map(x=>x.id===editingList?item:x);else data.lists=[...(data.lists||[]),item];save();editingList=null;listForm={title:"",items:""};alert("Todoリストを保存しました。");render()}
+  function advanceDue(due,repeat){
+    const base=due?due.slice(0,10):todayISO();const time=due&&due.length>10?due.slice(11,16):"";
+    const [y,m,d]=base.split("-").map(Number);const dt=new Date(y,m-1,d);
+    if(repeat==="daily")dt.setDate(dt.getDate()+1);
+    if(repeat==="weekly")dt.setDate(dt.getDate()+7);
+    if(repeat==="monthly")dt.setMonth(dt.getMonth()+1);
+    const iso=`${dt.getFullYear()}-${String(dt.getMonth()+1).padStart(2,"0")}-${String(dt.getDate()).padStart(2,"0")}`;
+    return time?`${iso} ${time}`:iso;
+  }
+  function toggleListItem(listId,itemId){const list=(data.lists||[]).find(x=>x.id===listId);if(!list)return;const items=listItems(list);const item=items.find(x=>x.id===itemId);if(!item)return;item.done=!item.done;if(item.done&&item.repeat){items.push({id:uid(),text:item.text,done:false,due:advanceDue(item.due,item.repeat),priority:item.priority||"",repeat:item.repeat})}list.items=items;save();render()}
   function removeListItem(listId,itemId){const list=(data.lists||[]).find(x=>x.id===listId);if(!list)return;const item=listItems(list).find(x=>x.id===itemId);if(!item||!confirm(`「${item.text}」を削除しますか？`))return;list.items=listItems(list).filter(x=>x.id!==itemId);save();render()}
-  function saveListItem(listId,itemId){const list=(data.lists||[]).find(x=>x.id===listId);if(!list)return;const row=document.querySelector(`[data-list-item-editor="${listId}"][data-item-id="${itemId}"]`);const items=listItems(list);const item=items.find(x=>x.id===itemId);if(!row||!item)return;const text=row.querySelector("[data-list-item-text]").value.trim();const date=row.querySelector("[data-list-item-date]").value;const time=row.querySelector("[data-list-item-time]").value;if(!text){alert("項目名を入力してください。");return}item.text=text;item.due=date+(date&&time?` ${time}`:"");if(!item.due)item.due=parseListDue(text);list.items=items;save();alert("Todo項目を保存しました。");render()}
-  function editList(id){const x=(data.lists||[]).find(l=>l.id===id);if(!x)return;editingList=id;listForm={title:x.title,items:listItems(x).map(item=>item.text).join("\n")};view="manage";render();window.scrollTo({top:0,behavior:"smooth"})}
+  function editList(id){const x=(data.lists||[]).find(l=>l.id===id);if(!x)return;editingList=id;listForm={title:x.title,items:listItems(x).map(item=>item.text+(item.priority?` !${PRIO_LABEL[item.priority]}`:"")).join("\n")};view="todo";render();window.scrollTo({top:0,behavior:"smooth"})}
   function removeList(id){if(!confirm("このリストを削除しますか？"))return;data.lists=(data.lists||[]).filter(x=>x.id!==id);save();render()}
   function submit(e){e.preventDefault();const get=id=>document.getElementById(id).value.trim();const rawDate=get("date");const normalized=normalizeEventDate(rawDate,get("time"));const date=normalized.date;if(!/^\d{4}(-\d{2}-\d{2})?$/.test(date)){alert("年はYYYY、日付はYYYY-MM-DD、または昭和60年の形式で入力してください。");return}const item={id:editing||uid(),date:normalized.date,time:normalized.time,title:get("title"),category:get("category"),summary:get("summary"),detail:get("detail")};if(editing)data.events=data.events.map(x=>x.id===editing?item:x);else data.events.push(item);save();editing=null;form={date:todayISO(),time:"",title:"",category:"",summary:"",detail:""};alert("保存しました。");render();}
   function edit(id){
     const x=data.events.find(e=>e.id===id);if(!x)return;
     const normalized=normalizeEventDate(x.date,x.time);
-    editing=id;form={date:normalized.date,time:normalized.time,title:x.title||"",category:x.category||"",summary:x.summary||"",detail:x.detail||""};view="manage";render();
+    editing=id;form={date:normalized.date,time:normalized.time,title:x.title||"",category:x.category||"",summary:x.summary||"",detail:x.detail||""};view="timeline";render();
     requestAnimationFrame(()=>{const editor=document.getElementById("event-form");editor?.scrollIntoView({behavior:"smooth",block:"start"});document.getElementById("title")?.focus()});
   }
   function remove(id){if(!confirm("この記録を削除しますか？"))return;data.events=data.events.filter(e=>e.id!==id);save();render()}
@@ -175,7 +625,7 @@
     const eraBase={明治:1867,大正:1911,昭和:1925,平成:1988,令和:2018};
     const seen=new Set();const next=[];
     for(const original of data.events){
-      const e={...original};const rawDate=String(e.date||"");const era=rawDate.match(/(明治|大正|昭和|平成|令和)(元|\d+)年/);
+      const e={...original};if((e.category==="自動整理"||e.detail==="自由記述からMy OSが整理しました")&&String(e.date)===todayISO())continue;const rawDate=String(e.date||"");const era=rawDate.match(/(明治|大正|昭和|平成|令和)(元|\d+)年/);
       if(era)e.date=String(eraBase[era[1]]+(era[2]==="元"?1:Number(era[2])));
       const title=eventTitle(e.title||"記録");
       const auto=e.category==="自動整理"||e.detail==="自由記述からMy OSが整理しました";
@@ -187,7 +637,37 @@
     }
     const before=data.events.length;data.events=next;save();alert(`年表を再校正しました。${before}件 → ${next.length}件`);render();
   }
-  function exportData(){const blob=new Blob([JSON.stringify(data,null,2)],{type:"application/json"});const a=document.createElement("a");a.href=URL.createObjectURL(blob);a.download="myos-backup.json";a.click();URL.revokeObjectURL(a.href)}
+  async function exportData(){
+    data.lastBackupAt=new Date().toISOString();save();
+    const text=JSON.stringify(data,null,2);
+    const filename=`myos-backup-${todayISO().replace(/-/g,"")}.json`;
+    try{
+      const file=new File([text],filename,{type:"application/json"});
+      if(navigator.canShare&&navigator.canShare({files:[file]})){await navigator.share({files:[file],title:"My OSバックアップ"});render();return}
+    }catch(e){if(e&&e.name==="AbortError"){render();return}}
+    try{
+      const blob=new Blob([text],{type:"application/json"});const a=document.createElement("a");a.href=URL.createObjectURL(blob);a.download=filename;document.body.appendChild(a);a.click();a.remove();setTimeout(()=>URL.revokeObjectURL(a.href),4000);
+    }catch{alert("ファイル保存ができませんでした。設定の「バックアップをコピー」を使ってください。")}
+    render();
+  }
+  async function copyBackup(){
+    const text=JSON.stringify(data,null,2);
+    try{await navigator.clipboard.writeText(text);data.lastBackupAt=new Date().toISOString();save();alert("バックアップをコピーしました。メモアプリなどに貼り付けて保管してください。");render()}
+    catch{const ta=document.getElementById("backup-paste");if(ta){ta.value=text;ta.focus();ta.select()}alert("自動コピーできませんでした。下の欄に表示したので、長押しでコピーしてください。")}
+  }
+  function importPaste(){
+    const ta=document.getElementById("backup-paste");const text=ta?ta.value.trim():"";
+    if(!text){alert("バックアップの文字列を貼り付けてください。");return}
+    try{
+      const x=JSON.parse(text);
+      if(!Array.isArray(x.events)||!Array.isArray(x.sections))throw Error();
+      x.events=x.events.filter(e=>e&&typeof e.date==="string"&&typeof e.title==="string");
+      x.sections=x.sections.filter(s=>s&&typeof s.title==="string"&&typeof s.content==="string");
+      if(!confirm(`バックアップ（年表${x.events.length}件）を読み込みます。今の記録は置き換わります。よろしいですか？`))return;
+      data={...initial,...x,lists:migrateLists(x.lists||[]),lastBackupAt:data.lastBackupAt||""};
+      data.sections=migrateSections(data.sections);save();alert("バックアップを読み込みました。");render();
+    }catch{alert("バックアップとして読み込めませんでした。文字列が途中で切れていないか確認してください。")}
+  }
   function importData(){const input=document.getElementById("backup-file");if(input)input.click()}
   function clearData(){if(confirm("My OSの端末内データをすべて削除しますか？バックアップがなければ戻せません。")){try{localStorage.removeItem(KEY)}catch{}data=load();render()}}
   render();
